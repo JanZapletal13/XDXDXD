@@ -1,0 +1,13 @@
+services:
+  asterisk:
+    build: ./asterisk
+    hostname: asterisk
+    networks:
+      voip:
+        ipv4_address: 172.20.0.20
+
+networks:
+  voip:
+    ipam:
+      config:
+        - subnet: 172.20.0.0/24
