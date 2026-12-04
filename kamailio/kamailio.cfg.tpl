@@ -11,8 +11,8 @@ listen=tls:172.20.0.10:5061
 
 loadmodule "pv.so"
 loadmodule "xlog.so"
-loadmodule "sl.so"
 loadmodule "tm.so"
+loadmodule "sl.so"
 loadmodule "rr.so"
 loadmodule "maxfwd.so"
 loadmodule "textops.so"
