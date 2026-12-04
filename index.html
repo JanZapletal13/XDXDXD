@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interoperabilita opensource řešení: Kamailio + Asterisk</title>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --bg-alt: #111827;
+      --card: #162033;
+      --border: #26344d;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.14);
+      --ok: #22c55e;
+      --ok-soft: rgba(34, 197, 94, 0.14);
+      --warn: #f59e0b;
+      --warn-soft: rgba(245, 158, 11, 0.14);
+      --err: #ef4444;
+      --err-soft: rgba(239, 68, 68, 0.14);
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+      --sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--sans);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    header {
+      background: radial-gradient(circle at top right, #1e293b 0%, #0b1120 65%);
+      border-bottom: 1px solid var(--border);
+      padding: 3.5rem 1.5rem 2.75rem;
+    }
+
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      margin-bottom: 1rem;
+    }
+
+    h1 {
+      margin: 0 0 0.75rem;
+      font-size: clamp(1.85rem, 3.5vw, 2.75rem);
+      line-height: 1.2;
+      color: #f8fafc;
+    }
+
+    .subtitle {
+      margin: 0 0 1.75rem;
+      font-size: 1.08rem;
+      color: var(--muted);
+      max-width: 780px;
+    }
+
+    .authors {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.25rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .author-pill {
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 0.5rem 0.95rem;
+      border-radius: 10px;
+      font-size: 0.93rem;
+    }
+
+    .author-pill strong {
+      color: #f8fafc;
+    }
+
+    .author-pill span {
+      color: var(--accent);
+      font-family: var(--mono);
+      font-size: 0.85rem;
+      margin-left: 0.35rem;
+    }
+
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(11, 17, 32, 0.92);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      padding: 0.75rem 1.5rem;
+    }
+
+    nav .nav-inner {
+      max-width: 1080px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1.1rem;
+      font-size: 0.9rem;
+    }
+
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      padding: 0.2rem 0.45rem;
+      border-radius: 6px;
+      transition: color 0.15s, background 0.15s;
+    }
+
+    nav a:hover {
+      color: #f8fafc;
+      background: var(--card);
+    }
+
+    main {
+      padding: 2.25rem 1.5rem 4rem;
+    }
+
+    section {
+      margin-bottom: 3rem;
+      scroll-margin-top: 4.25rem;
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      color: #f8fafc;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.5rem;
+      margin: 0 0 1.25rem;
+    }
+
+    h3 {
+      font-size: 1.15rem;
+      color: #f1f5f9;
+      margin: 1.5rem 0 0.65rem;
+    }
+
+    p {
+      margin: 0 0 1rem;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.15rem;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem 1.35rem;
+    }
+
+    .card h3 {
+      margin-top: 0;
+    }
+
+    .status {
+      display: inline-block;
+      padding: 0.2rem 0.6rem;
+      border-radius: 6px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    .status-ok {
+      background: var(--ok-soft);
+      color: var(--ok);
+      border: 1px solid rgba(34, 197, 94, 0.35);
+    }
+
+    .status-err {
+      background: var(--err-soft);
+      color: var(--err);
+      border: 1px solid rgba(239, 68, 68, 0.35);
+    }
+
+    .status-warn {
+      background: var(--warn-soft);
+      color: var(--warn);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+    }
+
+    .diagram-box {
+      background: var(--bg-alt);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem;
+      overflow-x: auto;
+      margin: 1.25rem 0;
+    }
+
+    svg {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1rem 0 1.25rem;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      font-size: 0.94rem;
+    }
+
+    th, td {
+      padding: 0.75rem 0.95rem;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background: #1d293e;
+      color: #f8fafc;
+      font-weight: 600;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    code {
+      font-family: var(--mono);
+      font-size: 0.88em;
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid var(--border);
+      padding: 0.12rem 0.38rem;
+      border-radius: 5px;
+      color: #7dd3fc;
+    }
+
+    pre {
+      background: #090e1a;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem 1.15rem;
+      overflow-x: auto;
+      font-family: var(--mono);
+      font-size: 0.86rem;
+      line-height: 1.55;
+      color: #cbd5e1;
+      margin: 0.75rem 0 1.25rem;
+    }
+
+    ul {
+      padding-left: 1.25rem;
+      margin: 0.5rem 0 1rem;
+    }
+
+    li {
+      margin-bottom: 0.45rem;
+    }
+
+    .links-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: 1rem;
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--card);
+      color: #f8fafc;
+      border: 1px solid var(--border);
+      padding: 0.55rem 0.95rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: border-color 0.15s, background 0.15s;
+    }
+
+    .btn:hover {
+      border-color: var(--accent);
+      background: #1c2942;
+    }
+
+    .btn-primary {
+      background: var(--accent-soft);
+      border-color: rgba(56, 189, 248, 0.45);
+      color: #e0f2fe;
+    }
+
+    .note {
+      border-left: 3px solid var(--accent);
+      background: rgba(56, 189, 248, 0.07);
+      padding: 0.85rem 1.1rem;
+      border-radius: 0 8px 8px 0;
+      color: #cbd5e1;
+      margin: 1rem 0;
+      font-size: 0.94rem;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 1.75rem 1.5rem;
+      color: var(--muted);
+      font-size: 0.88rem;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <div class="badge">Projekt VoIP &bull; Téma č. 2</div>
+      <h1>Interoperabilita opensource řešení (Kamailio + Asterisk)</h1>
+      <p class="subtitle">
+        Návrh, kontejnerové nasazení a analýza SIP signalizace na trunku mezi SIP proxy Kamailio a pobočkovou ústřednou Asterisk přes transportní protokoly UDP, TCP a TLS.
+      </p>
+      <div class="authors">
+        <div class="author-pill"><strong>Pavel Strakoš</strong><span>STR0648</span></div>
+        <div class="author-pill"><strong>Jan Zapletal</strong><span>ZAP0127</span></div>
+      </div>
+      <div class="links-bar">
+        <a class="btn btn-primary" href="../README.md">Repozitář &amp; README</a>
+        <a class="btn" href="../captures/">Zachycené PCAP soubory</a>
+        <a class="btn" href="#mereni">Výsledky měření</a>
+        <a class="btn" href="#tls-diagnostika">TLS diagnostika</a>
+        <a class="btn" href="#video">Demo video</a>
+      </div>
+    </div>
+  </header>
+
+  <nav>
+    <div class="nav-inner">
+      <a href="#uvod">1. Úvod</a>
+      <a href="#stav">2. Současný stav</a>
+      <a href="#konfigurace">3. Konfigurace</a>
+      <a href="#dukazy">4. Důkazy &amp; TLS diagnostika</a>
+      <a href="#nazor">5. Vlastní názor</a>
+      <a href="#zaver">6. Závěr</a>
+      <a href="#reference">7. Reference</a>
+    </div>
+  </nav>
+
+  <main class="container">
+
+    <!-- 1. ÚVOD -->
+    <section id="uvod">
+      <h2>1. Úvod a cíl projektu</h2>
+      <p>
+        Cílem projektu je ověřit interoperabilitu dvou klíčových opensource komponent moderní VoIP infrastruktury: <strong>Kamailio</strong> v roli vysoce propustné SIP proxy a <strong>Asterisk</strong> v roli pobočkové ústředny (PBX) a mediálního/aplikačního serveru.
+      </p>
+      <p>
+        Obě ústředny jsou nasazeny v izolovaných Docker kontejnerech v dedikované podsíti <code>172.20.0.0/24</code> a propojeny SIP trunkem. Projekt se zaměřuje na detailní porovnání chování SIP signalizace přes tři transportní vrstvy: <strong>UDP</strong>, <strong>TCP</strong> a šifrované <strong>TLS</strong>, včetně zachytávání paketů přímo na síťovém rozhraní kontejnerů pomocí <code>tcpdump</code> a jejich následné inspekce ve Wiresharku.
+      </p>
+
+      <div class="diagram-box" aria-label="Architektura testovacího prostředí">
+        <svg viewBox="0 0 920 230" width="920" height="230" role="img">
+          <defs>
+            <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8" />
+            </marker>
+          </defs>
+
+          <!-- Docker network frame -->
+          <rect x="10" y="10" width="900" height="210" rx="14" fill="#0f172a" stroke="#26344d" stroke-width="1.5" stroke-dasharray="6 4" />
+          <text x="28" y="34" fill="#94a3b8" font-family="monospace" font-size="13">Docker Bridge Network: voip (172.20.0.0/24)</text>
+
+          <!-- SIPp / OpenSSL client -->
+          <rect x="35" y="65" width="215" height="115" rx="10" fill="#162033" stroke="#38bdf8" stroke-width="1.5" />
+          <text x="142" y="95" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-weight="bold" font-size="15">SIPp / TLS Klient</text>
+          <text x="142" y="118" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="12">UAC scénář (INVITE/BYE)</text>
+          <text x="142" y="140" text-anchor="middle" fill="#7dd3fc" font-family="monospace" font-size="12">UDP/TCP :5060 | TLS :5061</text>
+          <text x="142" y="162" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="11">ca.crt ověření</text>
+
+          <!-- Arrow Client <-> Kamailio -->
+          <line x1="255" y1="122" x2="345" y2="122" stroke="#38bdf8" stroke-width="2" marker-start="url(#arrow)" marker-end="url(#arrow)" />
+          <text x="300" y="110" text-anchor="middle" fill="#cbd5e1" font-family="monospace" font-size="11">SIP</text>
+
+          <!-- Kamailio + Sniffer -->
+          <rect x="350" y="55" width="240" height="135" rx="10" fill="#162033" stroke="#22c55e" stroke-width="1.5" />
+          <text x="470" y="83" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-weight="bold" font-size="15">Kamailio (SIP Proxy)</text>
+          <text x="470" y="105" text-anchor="middle" fill="#22c55e" font-family="monospace" font-size="12">172.20.0.10</text>
+          <text x="470" y="126" text-anchor="middle" fill="#cbd5e1" font-family="monospace" font-size="11">UDP/TCP :5060 &bull; TLS :5061</text>
+          <rect x="370" y="140" width="200" height="36" rx="6" fill="#0b1120" stroke="#334155" />
+          <text x="470" y="162" text-anchor="middle" fill="#38bdf8" font-family="monospace" font-size="11">Sniffer (netshoot tcpdump)</text>
+
+          <!-- Arrow Kamailio <-> Asterisk -->
+          <line x1="595" y1="122" x2="675" y2="122" stroke="#38bdf8" stroke-width="2" marker-start="url(#arrow)" marker-end="url(#arrow)" />
+          <text x="635" y="110" text-anchor="middle" fill="#cbd5e1" font-family="monospace" font-size="11">Trunk</text>
+
+          <!-- Asterisk -->
+          <rect x="680" y="65" width="205" height="115" rx="10" fill="#162033" stroke="#f59e0b" stroke-width="1.5" />
+          <text x="782" y="95" text-anchor="middle" fill="#f8fafc" font-family="sans-serif" font-weight="bold" font-size="15">Asterisk 20.6 (PBX)</text>
+          <text x="782" y="118" text-anchor="middle" fill="#f59e0b" font-family="monospace" font-size="12">172.20.0.20</text>
+          <text x="782" y="140" text-anchor="middle" fill="#cbd5e1" font-family="monospace" font-size="11">chan_pjsip (from-kamailio)</text>
+          <text x="782" y="162" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="11">UDP/TCP :5060 &bull; TLS :5061</text>
+        </svg>
+      </div>
+    </section>
+
+    <!-- 2. SOUČASNÝ STAV -->
+    <section id="stav">
+      <h2>2. Současný stav řešení</h2>
+      <div class="grid-3">
+        <div class="card">
+          <span class="status status-ok">Funkční</span>
+          <h3>UDP Trunk &amp; Signalizace</h3>
+          <p>
+            Kompletní průchod hovoru (<code>INVITE</code> &rarr; <code>100 Trying</code> &rarr; <code>200 OK</code> &rarr; <code>ACK</code> &rarr; <code>BYE</code> &rarr; <code>200 OK</code>) přes port <code>5060/UDP</code> s 0 retransmisemi a 0 chybami.
+          </p>
+        </div>
+        <div class="card">
+          <span class="status status-ok">Funkční</span>
+          <h3>TCP Trunk &amp; Signalizace</h3>
+          <p>
+            Spolehlivé spojově orientované doručení SIP zpráv přes port <code>5060/TCP</code> včetně korektního ukončení dialogu a zachycení TCP handshakeu i SIP hlaviček.
+          </p>
+        </div>
+        <div class="card">
+          <span class="status status-warn">Částečně funkční</span>
+          <h3>TLS Šifrování (5061/TLS)</h3>
+          <p>
+            TLS spojení mezi klientem a Kamailiem úspěšně dokončí handshake a zašifruje SIP provoz (<code>client-tls.pcap</code>). Na trunku Kamailio &rarr; Asterisk handshake selhává.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. KONFIGURACE -->
+    <section id="konfigurace">
+      <h2>3. Podrobný popis konfigurace</h2>
+
+      <h3>3.1 Kontejnerová orchestrace a síťové zachytávání (<code>docker-compose.yml</code>)</h3>
+      <p>
+        Prostředí je definováno v souboru <code>docker-compose.yml</code> se statickými IP adresami v síti <code>voip</code> (<code>172.20.0.0/24</code>): Kamailio běží na <code>172.20.0.10</code> a Asterisk na <code>172.20.0.20</code>. Kontejner <code>sniffer</code> (image <code>nicolaka/netshoot</code>) sdílí síťový namespace se službou Kamailio (<code>network_mode: "service:kamailio"</code>), díky čemuž zachytává na jednom rozhraní <code>eth0</code> jak provoz klient &harr; Kamailio, tak trunk Kamailio &harr; Asterisk.
+      </p>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3>3.2 Kamailio SIP Proxy (<code>kamailio.cfg.tpl</code>, <code>tls.cfg</code>)</h3>
+          <ul>
+            <li>Naslouchá současně na <code>udp:0.0.0.0:5060</code>, <code>tcp:0.0.0.0:5060</code> a <code>tls:0.0.0.0:5061</code> se zapnutým <code>enable_tls=yes</code>.</li>
+            <li>Směrovací proměnná <code>$du = "sip:172.20.0.20:${TRUNK_PORT};transport=${TRUNK_PROTO}"</code> se dosazuje při startu kontejneru přes <code>envsubst</code>.</li>
+            <li>Používá <code>record_route()</code> pro <code>INVITE</code> i fallback pro in-dialog požadavky bez hlavičky <code>Route</code> (např. při testech přes SIPp).</li>
+            <li>TLS profil v <code>tls.cfg</code> definuje certifikát <code>kamailio.crt</code>, privátní klíč <code>kamailio.key</code> a kořenovou autoritu <code>ca.crt</code> s metodou <code>TLSv1.2+</code> / <code>TLSv1.2</code>.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>3.3 Asterisk 20.6 PBX (<code>pjsip.conf</code>)</h3>
+          <ul>
+            <li>Běží v kontejneru založeném na <code>ubuntu:24.04</code> s verzí <strong>Asterisk 20.6.0</strong> a moderním SIP stackem <code>chan_pjsip</code>.</li>
+            <li>Definuje tři transporty: <code>[transport-udp]</code> (<code>0.0.0.0:5060</code>), <code>[transport-tcp]</code> (<code>0.0.0.0:5060</code>) a <code>[transport-tls]</code> (<code>0.0.0.0:5061</code>).</li>
+            <li>Endpoint <code>[kamailio]</code> směřuje příchozí hovory do kontextu <code>from-kamailio</code>, vynucuje <code>direct_media=no</code>, <code>rtp_symmetric=yes</code>, <code>force_rport=yes</code> a povoluje kodeky <code>ulaw,alaw</code>.</li>
+            <li>Identifikace provozu z proxy je řízena sekcí <code>[kamailio-identify]</code> podle zdrojové IP adresy <code>172.20.0.10</code>.</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3>3.4 Certifikační autorita a automatizace testů</h3>
+      <p>
+        Skript <code>gen-certs.sh</code> vytváří lokální kořenovou autoritu <code>voip-lab-ca</code> a vystavuje X.509 certifikáty se správnými položkami <code>subjectAltName</code> (DNS i IP adresy) pro uzly <code>kamailio</code> (<code>172.20.0.10</code>), <code>asterisk</code> (<code>172.20.0.20</code>) a <code>client</code> (<code>127.0.0.1</code>). Skript <code>run-test.sh</code> následně automaticky spouští testovací hovory přes <code>SIPp</code> postupně pro UDP, TCP a TLS a ukládá zachycené pakety do složky <code>captures/</code>.
+      </p>
+
+      <h3>3.5 Přehled řešených technických problémů</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Oblast</th>
+            <th>Zjištěný problém</th>
+            <th>Provedené řešení / Stav</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Cross-platform skripty</td>
+            <td>Příkaz <code>sed -i ''</code> v <code>tls-matrix.sh</code> fungoval pouze na macOS (BSD sed) a na Linuxu (Debian GNU sed) selhával.</td>
+            <td>Nahrazeno přenositelným zápisem přes dočasný soubor (<code>sed -E ... &gt; *.tmp &amp;&amp; mv</code>), ověřeno na Debianu i macOS.</td>
+          </tr>
+          <tr>
+            <td>In-dialog SIP směrování</td>
+            <td>Požadavek <code>BYE</code> ze SIPp bez hlavičky <code>Route</code> končil odpovědí <code>404 Not here</code>.</td>
+            <td>Doplněn fallback v <code>request_route</code> pro požadavky s <code>has_totag()</code> bez <code>loose_route()</code> směrem na trunk.</td>
+          </tr>
+          <tr>
+            <td>TLS trunk handshake</td>
+            <td>Při navazování TLS spojení na trunku dochází k selhání handshaku (alert 70 / nesoulad vyjednávání TLS parametrů).</td>
+            <td>Zdokumentováno v sekci 4.3 včetně diagnostiky <code>transport-tls</code> a zachycených paketů.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- 4. DŮKAZY A MĚŘENÍ -->
+    <section id="dukazy">
+      <h2>4. Důkazy funkčnosti a TLS diagnostika</h2>
+
+      <h3 id="mereni">4.1 Srovnání transportních protokolů (UDP vs. TCP vs. TLS)</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Parametr</th>
+            <th>UDP (<code>5060/UDP</code>)</th>
+            <th>TCP (<code>5060/TCP</code>)</th>
+            <th>TLS (<code>5061/TLS</code>)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Stav testovacího hovoru (SIPp)</td>
+            <td><span class="status status-ok">Successful call: 1</span></td>
+            <td><span class="status status-ok">Successful call: 1</span></td>
+            <td><span class="status status-err">Failed call: 1</span></td>
+          </tr>
+          <tr>
+            <td>Spolehlivost na transportní vrstvě</td>
+            <td>Řeší aplikační vrstva SIP (časovače T1/T2)</td>
+            <td>Zajišťuje TCP (3-way handshake, ACK, sekvenční čísla)</td>
+            <td>TCP + TLS šifrovaný kanál (X.509 certifikáty)</td>
+          </tr>
+          <tr>
+            <td>Čitelnost ve Wiresharku</td>
+            <td>Plně čitelné SIP hlavičky a SDP tělo (filtr <code>sip</code>)</td>
+            <td>Plně čitelné SIP zprávy nad TCP streamem (filtr <code>sip</code>)</td>
+            <td>Pouze TLS handshake v plaintextu (<code>tls.handshake</code>), SIP payload šifrován</td>
+          </tr>
+          <tr>
+            <td>Důkazní záznam v repozitáři</td>
+            <td><code>captures/trunk-udp.pcap</code></td>
+            <td><code>captures/trunk-tcp.pcap</code></td>
+            <td><code>captures/client-tls.pcap</code>, <code>captures/trunk-tls-FAILED-handshake.pcap</code></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>4.2 Analýza paketů ve Wiresharku</h3>
+      <ul>
+        <li>
+          <strong>UDP a TCP signalizace (<code>trunk-udp.pcap</code>, <code>trunk-tcp.pcap</code>):</strong> Zobrazovací filtr <code>sip</code> ukáže kompletní průchod zpráv přes Kamailio proxy na Asterisk (zdvojnásobení paketů v jednom záznamu díky zachytávání na rozhraní Kamailia: příchozí hop klient &rarr; Kamailio a odchozí hop Kamailio &rarr; Asterisk).
+        </li>
+        <li>
+          <strong>TLS signalizace klient &rarr; Kamailio (<code>client-tls.pcap</code>):</strong> Filtr <code>tls.handshake</code> zobrazí výměnu <code>Client Hello</code>, <code>Server Hello</code>, <code>Certificate</code> a <code>Finished</code>, zatímco filtr <code>sip</code> nevrátí žádný paket, protože celá SIP zpráva <code>OPTIONS</code> i odpověď <code>200 OK</code> jsou přeneseny v šifrovaných záznamech <code>TLS Application Data</code>.
+        </li>
+      </ul>
+
+      <h3 id="tls-diagnostika">4.3 Diagnostika TLS trunku Kamailio &rarr; Asterisk (VM Debian)</h3>
+      <p>
+        Na virtuálním stroji s Debianem (čistý klon repozitáře) byla provedena kontrola konfigurace TLS vrstvy v běžícím kontejneru Asterisk:
+      </p>
+      <pre>$ docker compose exec asterisk asterisk -V
+Asterisk 20.6.0~dfsg+~cs6.13.40431414-2build5
+
+$ docker compose exec asterisk asterisk -rx "pjsip show transport transport-tls"
+Transport:  transport-tls             tls      0      0  0.0.0.0:5061
+  bind          : 0.0.0.0:5061
+  ca_list_file  : /etc/asterisk/keys/ca.crt
+  cert_file     : /etc/asterisk/keys/asterisk.crt
+  priv_key_file : /etc/asterisk/keys/asterisk.key
+  method        : tlsv1_2
+  verify_client : No
+  verify_server : No</pre>
+      <p>
+        <strong>Zjištění z testování:</strong> Transport <code>transport-tls</code> je v Asterisku 20.6.0 korektně registrován a naslouchá na portu <code>5061</code> s nastavenou metodou <code>tlsv1_2</code> a namountovanými certifikáty z <code>./certs</code>. Při spuštění end-to-end hovoru přes TLS (<code>172.20.0.10:5061</code>) však spojení selže ještě před odesláním SIP <code>INVITE</code> (<code>Unable to send TLS message</code> / <code>SSL_ERROR_WANT_READ</code>, TLS alert 70 při vyjednávání handshaku na trunku). Oproti tomu přímý TLS test klient &rarr; Kamailio proběhne úspěšně a vrací <code>SIP/2.0 200 OK</code>.
+      </p>
+
+      <div class="note" id="video">
+        <strong>Ukázka a doplňující materiály:</strong> Video prezentace průběhu testů (<code>./run-test.sh</code>, inspekce <code>trunk-udp.pcap</code> a <code>client-tls.pcap</code> ve Wiresharku a demonstrace neúspěšného TLS trunku) je přiložena v sekci Releases / dokumentaci projektu.
+      </div>
+    </section>
+
+    <!-- 5. VLASTNÍ NÁZOR -->
+    <section id="nazor">
+      <h2>5. Vlastní zhodnocení a zkušenosti</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Pavel Strakoš (STR0648)</h3>
+          <p>
+            Nasazení obou ústředen v Dockeru výrazně zrychlilo opakované testování i reprodukovatelnost na různých operačních systémech (macOS vs. Debian Linux). Největší přínos vidím v přímém porovnání paketů na jednom síťovém rozhraní proxy: u UDP a TCP je okamžitě vidět přidání hlavičky <code>Via</code> a <code>Record-Route</code> při průchodu přes Kamailio, zatímco u TLS zůstává celý aplikační obsah skrytý. Diagnostika TLS trunku ukázala, že i když mají obě strany správně načtené certifikáty i TLS 1.2, vzájemné vyjednávání parametrů mezi knihovnami OpenSSL v Kamailiu a PJSIP v Asterisku vyžaduje přesnou shodu šifer, SNI a podpory verzí protokolu.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Jan Zapletal (ZAP0127)</h3>
+          <p>
+            <em>(Doplní Jan svůj odstavec podle své části práce na Kamailiu, měření a skriptech.)</em>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. ZÁVĚR -->
+    <section id="zaver">
+      <h2>6. Závěr</h2>
+      <p>
+        V rámci projektu jsme úspěšně navrhli a zprovoznili kontejnerovou VoIP laboratoř propojující SIP proxy <strong>Kamailio</strong> a PBX <strong>Asterisk 20.6.0</strong>. Pomocí automatizovaných testů v nástroji <strong>SIPp</strong> a zachytávání paketů nástrojem <strong>tcpdump</strong> jsme ověřili a zdokumentovali kompletní průchod SIP signalizace přes protokoly <strong>UDP</strong> a <strong>TCP</strong>, ověřili šifrovanou komunikaci <strong>TLS</strong> mezi klientem a Kamailiem a provedli detailní diagnostiku příčin selhání TLS handshaku na trunku mezi oběma ústřednami.
+      </p>
+    </section>
+
+    <!-- 7. REFERENCE -->
+    <section id="reference">
+      <h2>7. Reference</h2>
+      <ul>
+        <li>RFC 3261 — <em>SIP: Session Initiation Protocol</em> (IETF)</li>
+        <li>RFC 5246 / RFC 8446 — <em>The Transport Layer Security (TLS) Protocol Version 1.2 / 1.3</em> (IETF)</li>
+        <li>Kamailio SIP Server Documentation — <em>TLS Module &amp; Core Routing</em> (<a href="https://www.kamailio.org/docs/" style="color:#7dd3fc;">kamailio.org/docs</a>)</li>
+        <li>Asterisk Documentation — <em>Configuring res_pjsip TLS Transports</em> (<a href="https://docs.asterisk.org/" style="color:#7dd3fc;">docs.asterisk.org</a>)</li>
+        <li>SIPp Traffic Generator Documentation (<a href="https://sipp.sourceforge.net/" style="color:#7dd3fc;">sipp.sourceforge.net</a>)</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer>
+    Projekt VoIP &bull; Interoperabilita Kamailio + Asterisk &bull; Pavel Strakoš (STR0648) &amp; Jan Zapletal (ZAP0127) &bull; 2026
+  </footer>
+
+</body>
+</html>
