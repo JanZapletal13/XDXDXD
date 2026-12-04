@@ -6,6 +6,7 @@ children=4
 
 listen=udp:0.0.0.0:5060
 listen=tcp:0.0.0.0:5060
+listen=tls:0.0.0.0:5061
 
 loadmodule "pv.so"
 loadmodule "xlog.so"
@@ -15,6 +16,9 @@ loadmodule "rr.so"
 loadmodule "maxfwd.so"
 loadmodule "textops.so"
 loadmodule "siputils.so"
+loadmodule "tls.so"
+
+modparam("tls", "config", "/etc/kamailio/tls.cfg")
 
 request_route {
     if (!mf_process_maxfwd_header("10")) {

@@ -2,6 +2,8 @@ services:
   asterisk:
     build: ./asterisk
     hostname: asterisk
+    volumes:
+      - ./certs:/etc/asterisk/keys:ro
     networks:
       voip:
         ipv4_address: 172.20.0.20
@@ -12,6 +14,8 @@ services:
     environment:
       TRUNK_PROTO: ${TRUNK_PROTO:-udp}
       TRUNK_PORT: ${TRUNK_PORT:-5060}
+    volumes:
+      - ./certs:/etc/certs:ro
     depends_on:
       - asterisk
     networks:
@@ -31,6 +35,8 @@ services:
   sipp:
     build: ./sipp
     profiles: ["test"]
+    volumes:
+      - ./certs:/certs:ro
     networks:
       - voip
 
