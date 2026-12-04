@@ -6,6 +6,34 @@ services:
       voip:
         ipv4_address: 172.20.0.20
 
+  kamailio:
+    build: ./kamailio
+    hostname: kamailio
+    environment:
+      TRUNK_PROTO: ${TRUNK_PROTO:-udp}
+      TRUNK_PORT: ${TRUNK_PORT:-5060}
+    depends_on:
+      - asterisk
+    networks:
+      voip:
+        ipv4_address: 172.20.0.10
+
+  # tcpdump ve stejném síťovém namespace jako Kamailio -> vidí provoz
+  # klient<->Kamailio i Kamailio<->Asterisk na rozhraní eth0
+  sniffer:
+    image: nicolaka/netshoot
+    network_mode: "service:kamailio"
+    cap_add: [NET_ADMIN, NET_RAW]
+    volumes:
+      - ./captures:/captures
+    command: ["tcpdump", "-i", "eth0", "-U", "-nn", "-w", "/captures/trunk-${TRUNK_PROTO:-udp}.pcap"]
+
+  sipp:
+    build: ./sipp
+    profiles: ["test"]
+    networks:
+      - voip
+
 networks:
   voip:
     ipam:
