@@ -5,9 +5,9 @@ log_stderror=yes
 children=4
 enable_tls=yes
 
-listen=udp:0.0.0.0:5060
-listen=tcp:0.0.0.0:5060
-listen=tls:0.0.0.0:5061
+listen=udp:172.20.0.10:5060
+listen=tcp:172.20.0.10:5060
+listen=tls:172.20.0.10:5061
 
 loadmodule "pv.so"
 loadmodule "xlog.so"
@@ -41,13 +41,11 @@ request_route {
         exit;
     }
 
-    # in-dialog požadavky se správnou Route hlavičkou
     if (has_totag()) {
         if (loose_route()) {
             route(RELAY);
             exit;
         }
-        # klient Route neposlal (např. SIPp bez rrs) -> pokračuj na trunk
         xlog("L_INFO", "in-dialog $rm bez Route, posílám na trunk\n");
     }
 
