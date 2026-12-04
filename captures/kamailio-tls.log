@@ -1,0 +1,59 @@
+kamailio-1  |  0(1) INFO: <core> [core/sctp_core.c:74]: sctp_core_check_support(): SCTP API not enabled - if you want to use it, load sctp module
+kamailio-1  |  0(1) WARNING: <core> [core/socket_info.c:1773]: fix_hostname(): could not rev. resolve 0.0.0.0
+kamailio-1  |  0(1) WARNING: <core> [core/socket_info.c:1773]: fix_hostname(): could not rev. resolve 0.0.0.0
+kamailio-1  |  0(1) WARNING: <core> [core/socket_info.c:1773]: fix_hostname(): could not rev. resolve 0.0.0.0
+kamailio-1  |  0(1) INFO: <core> [core/tcp_main.c:5205]: init_tcp(): using epoll_lt as the io watch method (auto detected)
+kamailio-1  | Listening on 
+kamailio-1  |              udp: 0.0.0.0:5060
+kamailio-1  |              tcp: 0.0.0.0:5060
+kamailio-1  |              tls: 0.0.0.0:5061
+kamailio-1  | Aliases: 
+kamailio-1  | 
+kamailio-1  |  0(1) ERROR: tm [tm_load.c:33]: load_tm():  Module not initialized yet, make sure that all modules that need tm module are loaded after tm in the configuration file
+kamailio-1  |  0(1) INFO: sl [sl.c:169]: mod_init(): could not bind tm module - only stateless mode available during modules initialization
+kamailio-1  |  0(1) INFO: rr [../outbound/api.h:53]: ob_load_api(): unable to import bind_ob - maybe module is not loaded
+kamailio-1  |  0(1) INFO: rr [rr_mod.c:185]: mod_init(): outbound module not available
+kamailio-1  |  0(1) INFO: tls [tls_mod.c:405]: mod_init(): use OpenSSL version: 300000d0
+kamailio-1  |  0(1) INFO: tls [tls_mod.c:407]: mod_init(): With ECDH-Support!
+kamailio-1  |  0(1) INFO: tls [tls_mod.c:410]: mod_init(): With Diffie Hellman
+kamailio-1  |  0(1) WARNING: tls [tls_init.c:978]: tls_h_mod_init_f(): openssl bug #1491 (crash/mem leaks on low memory) workaround enabled (on low memory tls operations will fail preemptively) with free memory thresholds 6815744 and 3407872 bytes
+kamailio-1  |  0(1) INFO: <core> [core/cfg/cfg_ctx.c:589]: cfg_set_now(): tls.low_mem_threshold1 has been changed to 6815744
+kamailio-1  |  0(1) INFO: <core> [core/cfg/cfg_ctx.c:589]: cfg_set_now(): tls.low_mem_threshold2 has been changed to 3407872
+kamailio-1  |  0(1) INFO: <core> [main.c:3189]: main(): processes (at least): 13 - shm size: 67108864 - pkg size: 8388608
+kamailio-1  |  0(1) INFO: <core> [core/udp_server.c:163]: probe_max_receive_buffer(): SO_RCVBUF is initially 212992 for fd 4
+kamailio-1  |  0(1) INFO: <core> [core/udp_server.c:233]: probe_max_receive_buffer(): SO_RCVBUF is finally 524288 on fd 4
+kamailio-1  |  1(8) INFO: tls [tls_domain.c:345]: ksr_tls_fill_missing(): TLSs<default>: tls_method=25
+kamailio-1  |  1(8) INFO: tls [tls_domain.c:357]: ksr_tls_fill_missing(): TLSs<default>: certificate='/etc/certs/kamailio.crt'
+kamailio-1  |  1(8) INFO: tls [tls_domain.c:364]: ksr_tls_fill_missing(): TLSs<default>: ca_list='/etc/certs/ca.crt'
+kamailio-1  |  1(8) INFO: tls [tls_domain.c:371]: ksr_tls_fill_missing(): TLSs<default>: ca_path='(null)'
+kamailio-1  |  1(8) INFO: tls [tls_domain.c:378]: ksr_tls_fill_missing(): TLSs<default>: crl='(null)'
+kamailio-1  |  1(8) INFO: tls [tls_domain.c:382]: ksr_tls_fill_missing(): TLSs<default>: require_certificate=0
+kamailio-1  |  1(8) INFO: tls [tls_domain.c:390]: ksr_tls_fill_missing(): TLSs<default>: cipher_list='(null)'
+kamailio-1  |  1(8) INFO: tls [tls_domain.c:397]: ksr_tls_fill_missing(): TLSs<default>: private_key='/etc/certs/kamailio.key'
+kamailio-1  |  1(8) INFO: tls [tls_domain.c:401]: ksr_tls_fill_missing(): TLSs<default>: verify_certificate=0
+kamailio-1  |  1(8) INFO: tls [tls_domain.c:406]: ksr_tls_fill_missing(): TLSs<default>: verify_depth=9
+kamailio-1  |  1(8) INFO: tls [tls_domain.c:410]: ksr_tls_fill_missing(): TLSs<default>: verify_client=0
+kamailio-1  |  1(8) NOTICE: tls [tls_domain.c:1168]: ksr_tls_fix_domain(): registered server_name callback handler for socket [:0], server_name='<default>' ...
+kamailio-1  |  1(8) INFO: tls [tls_domain.c:768]: set_verification(): TLSs<default>: No client certificate required and no checks performed
+kamailio-1  |  1(8) INFO: tls [tls_domain.c:345]: ksr_tls_fill_missing(): TLSc<default>: tls_method=18
+kamailio-1  |  1(8) INFO: tls [tls_domain.c:357]: ksr_tls_fill_missing(): TLSc<default>: certificate='/etc/certs/kamailio.crt'
+kamailio-1  |  1(8) INFO: tls [tls_domain.c:364]: ksr_tls_fill_missing(): TLSc<default>: ca_list='/etc/certs/ca.crt'
+kamailio-1  |  1(8) INFO: tls [tls_domain.c:371]: ksr_tls_fill_missing(): TLSc<default>: ca_path='(null)'
+kamailio-1  |  1(8) INFO: tls [tls_domain.c:378]: ksr_tls_fill_missing(): TLSc<default>: crl='(null)'
+kamailio-1  |  1(8) INFO: tls [tls_domain.c:382]: ksr_tls_fill_missing(): TLSc<default>: require_certificate=0
+kamailio-1  |  1(8) INFO: tls [tls_domain.c:390]: ksr_tls_fill_missing(): TLSc<default>: cipher_list='(null)'
+kamailio-1  |  1(8) INFO: tls [tls_domain.c:397]: ksr_tls_fill_missing(): TLSc<default>: private_key='/etc/certs/kamailio.key'
+kamailio-1  |  1(8) INFO: tls [tls_domain.c:401]: ksr_tls_fill_missing(): TLSc<default>: verify_certificate=0
+kamailio-1  |  1(8) INFO: tls [tls_domain.c:406]: ksr_tls_fill_missing(): TLSc<default>: verify_depth=9
+kamailio-1  |  1(8) INFO: tls [tls_domain.c:410]: ksr_tls_fill_missing(): TLSc<default>: verify_client=0
+kamailio-1  |  1(8) INFO: tls [tls_domain.c:773]: set_verification(): TLSc<default>: Server MAY present invalid certificate
+kamailio-1  |  2(9) INFO: <script>: INVITE from 172.20.0.2:5060 via udp, R-URI: sip:100@172.20.0.10:5060
+kamailio-1  |  2(9) WARNING: <core> [core/tcp_main.c:1445]: tcp_do_connect(): 172.20.0.20:5061: could not find corresponding listening socket for 172.20.0.10, using default...
+kamailio-1  |  2(9) INFO: <core> [core/tcp_main.c:3097]: tcpconn_1st_send(): quick connect for 0xffffa265b900 sock 6
+kamailio-1  |  8(15) ERROR: tls [tls_server.c:1332]: tls_h_read_f(): protocol level error
+kamailio-1  |  8(15) ERROR: tls [tls_util.h:49]: tls_err_ret(): TLS write:error:0A000102:SSL routines::reason(258) (sni: unknown)
+kamailio-1  |  8(15) ERROR: tls [tls_server.c:1336]: tls_h_read_f(): src addr: 172.20.0.20:5061
+kamailio-1  |  8(15) ERROR: tls [tls_server.c:1339]: tls_h_read_f(): dst addr: 172.20.0.10:40545
+kamailio-1  |  8(15) ERROR: <core> [core/tcp_read.c:1523]: tcp_read_req(): ERROR: tcp_read_req: error reading - c: 0xffffa265b900 r: 0xffffa265ba28 (-1)
+kamailio-1  |  3(10) INFO: <script>: ACK from 172.20.0.2:5060 via udp, R-URI: sip:100@172.20.0.10:5060
+kamailio-1  |  3(10) INFO: <script>: in-dialog ACK bez Route, posílám na trunk

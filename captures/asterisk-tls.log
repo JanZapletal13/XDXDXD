@@ -1,0 +1,1900 @@
+asterisk-1  | [0mAsterisk 20.6.0~dfsg+~cs6.13.40431414-2build5, Copyright (C) 1999 - 2022, Sangoma Technologies Corporation and others.
+asterisk-1  | Created by Mark Spencer <markster@digium.com>
+asterisk-1  | Asterisk comes with ABSOLUTELY NO WARRANTY; type 'core show warranty' for details.
+asterisk-1  | This is free software, with components licensed under the GNU General Public
+asterisk-1  | License version 2 and other licenses; you are welcome to redistribute it under
+asterisk-1  | certain conditions. Type 'core show license' for details.
+asterisk-1  | =========================================================================
+asterisk-1  | Manager registered action DBGet
+asterisk-1  | Manager registered action DBGetTree
+asterisk-1  | Manager registered action DBPut
+asterisk-1  | Manager registered action DBDel
+asterisk-1  | Manager registered action DBDelTree
+asterisk-1  | PBX UUID: 9f8d0182-4348-4f8b-bd81-ecd09363ad18
+asterisk-1  | Registered 'audio' codec 'amr' at sample rate '8000' with id '1'
+asterisk-1  | Created cached format with name 'amr'
+asterisk-1  | Registered 'audio' codec 'amrwb' at sample rate '16000' with id '2'
+asterisk-1  | Created cached format with name 'amrwb'
+asterisk-1  | Registered 'audio' codec 'codec2' at sample rate '8000' with id '3'
+asterisk-1  | Created cached format with name 'codec2'
+asterisk-1  | Registered 'audio' codec 'g723' at sample rate '8000' with id '4'
+asterisk-1  | Created cached format with name 'g723'
+asterisk-1  | Registered 'audio' codec 'ulaw' at sample rate '8000' with id '5'
+asterisk-1  | Created cached format with name 'ulaw'
+asterisk-1  | Registered 'audio' codec 'alaw' at sample rate '8000' with id '6'
+asterisk-1  | Created cached format with name 'alaw'
+asterisk-1  | Registered 'audio' codec 'gsm' at sample rate '8000' with id '7'
+asterisk-1  | Created cached format with name 'gsm'
+asterisk-1  | Registered 'audio' codec 'g726' at sample rate '8000' with id '8'
+asterisk-1  | Created cached format with name 'g726'
+asterisk-1  | Registered 'audio' codec 'g726aal2' at sample rate '8000' with id '9'
+asterisk-1  | Created cached format with name 'g726aal2'
+asterisk-1  | Registered 'audio' codec 'adpcm' at sample rate '8000' with id '10'
+asterisk-1  | Created cached format with name 'adpcm'
+asterisk-1  | Registered 'audio' codec 'slin' at sample rate '8000' with id '11'
+asterisk-1  | Created cached format with name 'slin'
+asterisk-1  | Registered 'audio' codec 'slin' at sample rate '12000' with id '12'
+asterisk-1  | Created cached format with name 'slin12'
+asterisk-1  | Registered 'audio' codec 'slin' at sample rate '16000' with id '13'
+asterisk-1  | Created cached format with name 'slin16'
+asterisk-1  | Registered 'audio' codec 'slin' at sample rate '24000' with id '14'
+asterisk-1  | Created cached format with name 'slin24'
+asterisk-1  | Registered 'audio' codec 'slin' at sample rate '32000' with id '15'
+asterisk-1  | Created cached format with name 'slin32'
+asterisk-1  | Registered 'audio' codec 'slin' at sample rate '44100' with id '16'
+asterisk-1  | Created cached format with name 'slin44'
+asterisk-1  | Registered 'audio' codec 'slin' at sample rate '48000' with id '17'
+asterisk-1  | Created cached format with name 'slin48'
+asterisk-1  | Registered 'audio' codec 'slin' at sample rate '96000' with id '18'
+asterisk-1  | Created cached format with name 'slin96'
+asterisk-1  | Registered 'audio' codec 'slin' at sample rate '192000' with id '19'
+asterisk-1  | Created cached format with name 'slin192'
+asterisk-1  | Registered 'audio' codec 'lpc10' at sample rate '8000' with id '20'
+asterisk-1  | Created cached format with name 'lpc10'
+asterisk-1  | Registered 'audio' codec 'g729' at sample rate '8000' with id '21'
+asterisk-1  | Created cached format with name 'g729'
+asterisk-1  | Registered 'audio' codec 'speex' at sample rate '8000' with id '22'
+asterisk-1  | Created cached format with name 'speex'
+asterisk-1  | Registered 'audio' codec 'speex' at sample rate '16000' with id '23'
+asterisk-1  | Created cached format with name 'speex16'
+asterisk-1  | Registered 'audio' codec 'speex' at sample rate '32000' with id '24'
+asterisk-1  | Created cached format with name 'speex32'
+asterisk-1  | Registered 'audio' codec 'ilbc' at sample rate '8000' with id '25'
+asterisk-1  | Created cached format with name 'ilbc'
+asterisk-1  | Registered 'audio' codec 'g722' at sample rate '16000' with id '26'
+asterisk-1  | Created cached format with name 'g722'
+asterisk-1  | Registered 'audio' codec 'siren7' at sample rate '16000' with id '27'
+asterisk-1  | Created cached format with name 'siren7'
+asterisk-1  | Registered 'audio' codec 'siren14' at sample rate '32000' with id '28'
+asterisk-1  | Created cached format with name 'siren14'
+asterisk-1  | Registered 'audio' codec 'g719' at sample rate '48000' with id '29'
+asterisk-1  | Created cached format with name 'g719'
+asterisk-1  | Registered 'audio' codec 'opus' at sample rate '48000' with id '30'
+asterisk-1  | Created cached format with name 'opus'
+asterisk-1  | Registered 'image' codec 'jpeg' at sample rate '0' with id '31'
+asterisk-1  | Created cached format with name 'jpeg'
+asterisk-1  | Registered 'image' codec 'png' at sample rate '0' with id '32'
+asterisk-1  | Created cached format with name 'png'
+asterisk-1  | Registered 'video' codec 'h261' at sample rate '1000' with id '33'
+asterisk-1  | Created cached format with name 'h261'
+asterisk-1  | Registered 'video' codec 'h263' at sample rate '1000' with id '34'
+asterisk-1  | Created cached format with name 'h263'
+asterisk-1  | Registered 'video' codec 'h263p' at sample rate '1000' with id '35'
+asterisk-1  | Created cached format with name 'h263p'
+asterisk-1  | Registered 'video' codec 'h264' at sample rate '1000' with id '36'
+asterisk-1  | Created cached format with name 'h264'
+asterisk-1  | Registered 'video' codec 'h265' at sample rate '1000' with id '37'
+asterisk-1  | Created cached format with name 'h265'
+asterisk-1  | Registered 'video' codec 'mpeg4' at sample rate '1000' with id '38'
+asterisk-1  | Created cached format with name 'mpeg4'
+asterisk-1  | Registered 'video' codec 'vp8' at sample rate '1000' with id '39'
+asterisk-1  | Created cached format with name 'vp8'
+asterisk-1  | Registered 'video' codec 'vp9' at sample rate '1000' with id '40'
+asterisk-1  | Created cached format with name 'vp9'
+asterisk-1  | Registered 'text' codec 'red' at sample rate '0' with id '41'
+asterisk-1  | Created cached format with name 'red'
+asterisk-1  | Registered 'text' codec 't140' at sample rate '0' with id '42'
+asterisk-1  | Created cached format with name 't140'
+asterisk-1  | Registered 'image' codec 't38' at sample rate '0' with id '43'
+asterisk-1  | Created cached format with name 't38'
+asterisk-1  | Registered 'audio' codec 'none' at sample rate '8000' with id '44'
+asterisk-1  | Created cached format with name 'none'
+asterisk-1  | Registered 'audio' codec 'silk' at sample rate '8000' with id '45'
+asterisk-1  | Created cached format with name 'silk8'
+asterisk-1  | Registered 'audio' codec 'silk' at sample rate '12000' with id '46'
+asterisk-1  | Created cached format with name 'silk12'
+asterisk-1  | Registered 'audio' codec 'silk' at sample rate '16000' with id '47'
+asterisk-1  | Created cached format with name 'silk16'
+asterisk-1  | Registered 'audio' codec 'silk' at sample rate '24000' with id '48'
+asterisk-1  | Created cached format with name 'silk24'
+asterisk-1  | Sorcery registered wizard 'bucket'
+asterisk-1  | Sorcery registered wizard 'bucket_file'
+asterisk-1  | Registered custom function '[1;36mLOG_GROUP[0m'
+asterisk-1  | [1;30m  == [0mMessage handler 'dialplan' registered.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mMESSAGE[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mMESSAGE_DATA[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mMessageSend[0m'
+asterisk-1  | [1;30m  == [0mManager registered action MessageSend
+asterisk-1  | [1;30m  == [0mRegistered channel type 'Surrogate' (Surrogate channel used to pull channel from an application)
+asterisk-1  | [1;30m  == [0mManager registered action BridgeTechnologyList
+asterisk-1  | [1;30m  == [0mManager registered action BridgeTechnologySuspend
+asterisk-1  | [1;30m  == [0mManager registered action BridgeTechnologyUnsuspend
+asterisk-1  | [1;30m  == [0mRegistered DNS resolver 'system' with priority '2147483647'
+asterisk-1  | [1;30m [0mAsterisk PBX Core Initializing
+asterisk-1  | [1;30m  == [0mRegistering builtin functions:
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mEXCEPTION[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mTESTTIME[0m'
+asterisk-1  | [1;30m  == [0mManager registered action ShowDialPlan
+asterisk-1  | [1;30m  == [0mManager registered action ExtensionStateList
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mAnswer[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mBackGround[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mBusy[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mCongestion[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mExecIfTime[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mGoto[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mGotoIf[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mGotoIfTime[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mImportVar[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mHangup[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mIncomplete[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mNoOp[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mProceeding[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mProgress[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mRaiseException[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mRinging[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mSayAlpha[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mSayAlphaCase[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mSayDigits[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mSayMoney[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mSayNumber[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mSayOrdinal[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mSayPhonetic[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mSetAMAFlags[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mWait[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mWaitDigit[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mWaitExten[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mSet[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mMSet[0m'
+asterisk-1  | [1;30m  == [0mRegistered channel type 'Local' (Local Proxy Channel Driver)
+asterisk-1  | [1;30m  == [0mManager registered action LocalOptimizeAway
+asterisk-1  | [1;30m [0mAsterisk Dynamic Loader Starting:
+asterisk-1  | [Dec  4 10:27:21] [1;33mNOTICE[0m[1]: [1;37mloader.c[0m:[1;37m2405[0m [1;37mload_modules[0m: 361 modules will be loaded.
+asterisk-1  | [1;30m [0mLoading logger.
+asterisk-1  | [1;30m  == [0mlogger => ([0;33mLogger[0m)
+asterisk-1  | [1;30m [0mLoading extconfig.
+asterisk-1  | [1;30m  == [0mextconfig => ([0;33mConfiguration[0m)
+asterisk-1  | [1;30m [0mLoading res_odbc_transaction.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mODBC_Commit[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mODBC_Rollback[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mODBC[0m'
+asterisk-1  | [1;30m  == [0mres_odbc_transaction.so => ([0;33mODBC transaction resource[0m)
+asterisk-1  | [1;30m [0mLoading res_odbc.so.
+asterisk-1  | [1;30m  == [0mres_odbc.so => ([0;33mODBC resource[0m)
+asterisk-1  | [1;30m [0mLoading res_curl.so.
+asterisk-1  | [1;30m  == [0mres_curl.so => ([0;33mcURL Resource Module[0m)
+asterisk-1  | [1;30m [0mLoading func_curl.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mCURL[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mCURLOPT[0m'
+asterisk-1  | [1;30m  == [0mfunc_curl.so => ([0;33mLoad external URL[0m)
+asterisk-1  | [1;30m [0mLoading res_config_curl.so.
+asterisk-1  | [1;30m  == [0mres_config_curl.so => ([0;33mRealtime Curl configuration[0m)
+asterisk-1  | [1;30m [0mLoading res_sorcery_config.so.
+asterisk-1  | [1;30m  == [0mSorcery registered wizard 'config'
+asterisk-1  | [1;30m  == [0mres_sorcery_config.so => ([0;33mSorcery Configuration File Object Wizard[0m)
+asterisk-1  | [1;30m [0mLoading res_sorcery_memory.so.
+asterisk-1  | [1;30m  == [0mSorcery registered wizard 'memory'
+asterisk-1  | [1;30m  == [0mres_sorcery_memory.so => ([0;33mSorcery In-Memory Object Wizard[0m)
+asterisk-1  | [1;30m [0mLoading res_sorcery_astdb.so.
+asterisk-1  | [1;30m  == [0mSorcery registered wizard 'astdb'
+asterisk-1  | [1;30m  == [0mres_sorcery_astdb.so => ([0;33mSorcery Astdb Object Wizard[0m)
+asterisk-1  | [1;30m [0mLoading res_config_odbc.so.
+asterisk-1  | [1;30m  == [0mres_config_odbc.so => ([0;33mRealtime ODBC configuration[0m)
+asterisk-1  | [1;30m [0mLoading res_sorcery_realtime.so.
+asterisk-1  | [1;30m  == [0mSorcery registered wizard 'realtime'
+asterisk-1  | [1;30m  == [0mres_sorcery_realtime.so => ([0;33mSorcery Realtime Object Wizard[0m)
+asterisk-1  | [1;30m [0mLoading res_config_pgsql.so.
+asterisk-1  | [Dec  4 10:27:22] [1;31mERROR[0m[1]: [1;37mres_config_pgsql.c[0m:[1;37m1609[0m [1;37mpgsql_reconnect[0m: PostgreSQL RealTime: Failed to connect database asterisk on 127.0.0.1: 
+asterisk-1  | [Dec  4 10:27:22] [1;31mWARNING[0m[1]: [1;37mres_config_pgsql.c[0m:[1;37m1547[0m [1;37mparse_config[0m: PostgreSQL RealTime: Couldn't establish connection. Check debug.
+asterisk-1  | [1;30m  == [0mPostgreSQL RealTime reloaded.
+asterisk-1  | [1;30m  == [0mres_config_pgsql.so => ([0;33mPostgreSQL RealTime Configuration Driver[0m)
+asterisk-1  | [1;30m [0mLoading res_format_attr_opus.so.
+asterisk-1  | [1;30m  == [0mRegistered format interface for codec 'opus'
+asterisk-1  | [1;30m  == [0mres_format_attr_opus.so => ([0;33mOpus Format Attribute Module[0m)
+asterisk-1  | [1;30m [0mLoading res_sorcery_memory_cache.so.
+asterisk-1  | [1;30m  == [0mSorcery registered wizard 'memory_cache'
+asterisk-1  | [1;30m  == [0mManager registered action SorceryMemoryCacheExpireObject
+asterisk-1  | [1;30m  == [0mManager registered action SorceryMemoryCacheExpire
+asterisk-1  | [1;30m  == [0mManager registered action SorceryMemoryCacheStaleObject
+asterisk-1  | [1;30m  == [0mManager registered action SorceryMemoryCacheStale
+asterisk-1  | [1;30m  == [0mManager registered action SorceryMemoryCachePopulate
+asterisk-1  | [1;30m  == [0mres_sorcery_memory_cache.so => ([0;33mSorcery Memory Cache Object Wizard[0m)
+asterisk-1  | [1;30m [0mLoading res_pjsip_config_wizard.so.
+asterisk-1  | [1;30m  == [0mres_pjsip_config_wizard.so => ([0;33mPJSIP Config Wizard[0m)
+asterisk-1  | [1;30m [0mLoading res_config_ldap.so.
+asterisk-1  | [Dec  4 10:27:22] [1;33mNOTICE[0m[1]: [1;37mres_config_ldap.c[0m:[1;37m1832[0m [1;37mparse_config[0m: No directory user found, anonymous binding as default.
+asterisk-1  | [Dec  4 10:27:22] [1;31mERROR[0m[1]: [1;37mres_config_ldap.c[0m:[1;37m1858[0m [1;37mparse_config[0m: No directory URL or host found.
+asterisk-1  | [Dec  4 10:27:22] [1;31mERROR[0m[1]: [1;37mres_config_ldap.c[0m:[1;37m1720[0m [1;37mload_module[0m: Cannot load LDAP RealTime driver.
+asterisk-1  | [1;30m  == [0mres_config_ldap.so => ([0;33mLDAP realtime interface[0m)
+asterisk-1  | [1;30m [0mLoading res_config_sqlite3.so.
+asterisk-1  | [1;30m  == [0mres_config_sqlite3.so => ([0;33mSQLite 3 realtime config engine[0m)
+asterisk-1  | [1;30m [0mLoading res_statsd.so.
+asterisk-1  | [1;30m  == [0mres_statsd.so => ([0;33mStatsD client support[0m)
+asterisk-1  | [1;30m [0mLoading udptl.
+asterisk-1  | [1;30m  == [0mudptl => ([0;33mUDPTL[0m)
+asterisk-1  | [1;30m [0mLoading plc.
+asterisk-1  | [1;30m  == [0mplc => ([0;33mPLC[0m)
+asterisk-1  | [1;30m [0mLoading acl.
+asterisk-1  | [1;30m  == [0macl => ([0;33mNamed ACL system[0m)
+asterisk-1  | [1;30m [0mLoading http.
+asterisk-1  | [1;30m  == [0mhttp => ([0;33mBuilt-in HTTP Server[0m)
+asterisk-1  | [1;30m [0mLoading manager.
+asterisk-1  | [1;30m  == [0mManager registered action Ping
+asterisk-1  | [1;30m  == [0mManager registered action Events
+asterisk-1  | [1;30m  == [0mManager registered action Logoff
+asterisk-1  | [1;30m  == [0mManager registered action Login
+asterisk-1  | [1;30m  == [0mManager registered action Challenge
+asterisk-1  | [1;30m  == [0mManager registered action Hangup
+asterisk-1  | [1;30m  == [0mManager registered action Status
+asterisk-1  | [1;30m  == [0mManager registered action Setvar
+asterisk-1  | [1;30m  == [0mManager registered action Getvar
+asterisk-1  | [1;30m  == [0mManager registered action GetConfig
+asterisk-1  | [1;30m  == [0mManager registered action GetConfigJSON
+asterisk-1  | [1;30m  == [0mManager registered action UpdateConfig
+asterisk-1  | [1;30m  == [0mManager registered action CreateConfig
+asterisk-1  | [1;30m  == [0mManager registered action ListCategories
+asterisk-1  | [1;30m  == [0mManager registered action Redirect
+asterisk-1  | [1;30m  == [0mManager registered action Atxfer
+asterisk-1  | [1;30m  == [0mManager registered action CancelAtxfer
+asterisk-1  | [1;30m  == [0mManager registered action Originate
+asterisk-1  | [1;30m  == [0mManager registered action Command
+asterisk-1  | [1;30m  == [0mManager registered action ExtensionState
+asterisk-1  | [1;30m  == [0mManager registered action PresenceState
+asterisk-1  | [1;30m  == [0mManager registered action AbsoluteTimeout
+asterisk-1  | [1;30m  == [0mManager registered action MailboxStatus
+asterisk-1  | [1;30m  == [0mManager registered action MailboxCount
+asterisk-1  | [1;30m  == [0mManager registered action ListCommands
+asterisk-1  | [1;30m  == [0mManager registered action SendText
+asterisk-1  | [1;30m  == [0mManager registered action UserEvent
+asterisk-1  | [1;30m  == [0mManager registered action WaitEvent
+asterisk-1  | [1;30m  == [0mManager registered action CoreSettings
+asterisk-1  | [1;30m  == [0mManager registered action CoreStatus
+asterisk-1  | [1;30m  == [0mManager registered action Reload
+asterisk-1  | [1;30m  == [0mManager registered action LoggerRotate
+asterisk-1  | [1;30m  == [0mManager registered action CoreShowChannels
+asterisk-1  | [1;30m  == [0mManager registered action CoreShowChannelMap
+asterisk-1  | [1;30m  == [0mManager registered action ModuleLoad
+asterisk-1  | [1;30m  == [0mManager registered action ModuleCheck
+asterisk-1  | [1;30m  == [0mManager registered action AOCMessage
+asterisk-1  | [1;30m  == [0mManager registered action Filter
+asterisk-1  | [1;30m  == [0mManager registered action BlindTransfer
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mAMI_CLIENT[0m'
+asterisk-1  | [1;30m  == [0mManager registered action BridgeList
+asterisk-1  | [1;30m  == [0mManager registered action BridgeInfo
+asterisk-1  | [1;30m  == [0mManager registered action BridgeDestroy
+asterisk-1  | [1;30m  == [0mManager registered action BridgeKick
+asterisk-1  | [1;30m  == [0mmanager => ([0;33mAsterisk Manager Interface[0m)
+asterisk-1  | [1;30m [0mLoading indications.
+asterisk-1  | [1;30m    -- [0mRegistered indication country 'at'
+asterisk-1  | [1;30m    -- [0mRegistered indication country 'au'
+asterisk-1  | [1;30m    -- [0mRegistered indication country 'bg'
+asterisk-1  | [1;30m    -- [0mRegistered indication country 'br'
+asterisk-1  | [1;30m    -- [0mRegistered indication country 'be'
+asterisk-1  | [1;30m    -- [0mRegistered indication country 'ch'
+asterisk-1  | [1;30m    -- [0mRegistered indication country 'cl'
+asterisk-1  | [1;30m    -- [0mRegistered indication country 'cn'
+asterisk-1  | [1;30m    -- [0mRegistered indication country 'cz'
+asterisk-1  | [1;30m    -- [0mRegistered indication country 'de'
+asterisk-1  | [1;30m    -- [0mRegistered indication country 'dk'
+asterisk-1  | [1;30m    -- [0mRegistered indication country 'ee'
+asterisk-1  | [1;30m    -- [0mRegistered indication country 'es'
+asterisk-1  | [1;30m    -- [0mRegistered indication country 'fi'
+asterisk-1  | [1;30m    -- [0mRegistered indication country 'fr'
+asterisk-1  | [1;30m    -- [0mRegistered indication country 'gr'
+asterisk-1  | [1;30m    -- [0mRegistered indication country 'hu'
+asterisk-1  | [1;30m    -- [0mRegistered indication country 'id'
+asterisk-1  | [1;30m    -- [0mRegistered indication country 'il'
+asterisk-1  | [1;30m    -- [0mRegistered indication country 'in'
+asterisk-1  | [1;30m    -- [0mRegistered indication country 'it'
+asterisk-1  | [1;30m    -- [0mRegistered indication country 'lt'
+asterisk-1  | [1;30m    -- [0mRegistered indication country 'jp'
+asterisk-1  | [1;30m    -- [0mRegistered indication country 'mx'
+asterisk-1  | [1;30m    -- [0mRegistered indication country 'my'
+asterisk-1  | [1;30m    -- [0mRegistered indication country 'nl'
+asterisk-1  | [1;30m    -- [0mRegistered indication country 'no'
+asterisk-1  | [1;30m    -- [0mRegistered indication country 'nz'
+asterisk-1  | [1;30m    -- [0mRegistered indication country 'ph'
+asterisk-1  | [1;30m    -- [0mRegistered indication country 'pl'
+asterisk-1  | [1;30m    -- [0mRegistered indication country 'pt'
+asterisk-1  | [1;30m    -- [0mRegistered indication country 'ru'
+asterisk-1  | [1;30m    -- [0mRegistered indication country 'se'
+asterisk-1  | [1;30m    -- [0mRegistered indication country 'sg'
+asterisk-1  | [1;30m    -- [0mRegistered indication country 'th'
+asterisk-1  | [1;30m    -- [0mRegistered indication country 'uk'
+asterisk-1  | [1;30m    -- [0mRegistered indication country 'us'
+asterisk-1  | [1;30m    -- [0mRegistered indication country 'us-old'
+asterisk-1  | [1;30m    -- [0mRegistered indication country 'tw'
+asterisk-1  | [1;30m    -- [0mRegistered indication country 've'
+asterisk-1  | [1;30m    -- [0mRegistered indication country 'za'
+asterisk-1  | [Dec  4 10:27:22] [1;33mNOTICE[0m[1]: [1;37mindications.c[0m:[1;37m1100[0m [1;37mload_indications[0m: Default country for indication tones: us
+asterisk-1  | [Dec  4 10:27:22] [1;33mNOTICE[0m[1]: [1;37mindications.c[0m:[1;37m424[0m [1;37mast_set_indication_country[0m: Setting default indication country to 'us'
+asterisk-1  | [1;30m  == [0mindications => ([0;33mIndication Tone Handling[0m)
+asterisk-1  | [1;30m [0mLoading features.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mFEATURE[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mFEATUREMAP[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mBridge[0m'
+asterisk-1  | [1;30m  == [0mManager registered action Bridge
+asterisk-1  | [1;30m  == [0mfeatures => ([0;33mCall Features[0m)
+asterisk-1  | [1;30m [0mLoading enum.
+asterisk-1  | [1;30m  == [0menum => ([0;33mENUM Support[0m)
+asterisk-1  | [1;30m [0mLoading dsp.
+asterisk-1  | [1;30m  == [0mdsp => ([0;33mDSP[0m)
+asterisk-1  | [1;30m [0mLoading dnsmgr.
+asterisk-1  | [1;30m  == [0mdnsmgr => ([0;33mDNS Manager[0m)
+asterisk-1  | [1;30m [0mLoading cel.
+asterisk-1  | [1;30m  == [0mcel => ([0;33mCEL Engine[0m)
+asterisk-1  | [1;30m [0mLoading cdr.
+asterisk-1  | [Dec  4 10:27:22] [1;33mNOTICE[0m[1]: [1;37mcdr.c[0m:[1;37m4568[0m [1;37mcdr_toggle_runtime_options[0m: CDR simple logging enabled.
+asterisk-1  | [1;30m  == [0mcdr => ([0;33mCDR Engine[0m)
+asterisk-1  | [1;30m [0mLoading ccss.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mCallCompletionRequest[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mCallCompletionCancel[0m'
+asterisk-1  | [1;30m  == [0mccss => ([0;33mCall Completion Supplementary Services[0m)
+asterisk-1  | [1;30m [0mLoading res_timing_timerfd.so.
+asterisk-1  | [1;30m  == [0mres_timing_timerfd.so => ([0;33mTimerfd Timing Interface[0m)
+asterisk-1  | [1;30m [0mLoading res_geolocation.so.
+asterisk-1  | [Dec  4 10:27:22] [1;31mWARNING[0m[1]: [1;37mconfig.c[0m:[1;37m2130[0m [1;37mprocess_text_line[0m: parse error: No category context for line 310 of /etc/asterisk/geolocation.conf
+asterisk-1  | [Dec  4 10:27:22] [1;31mERROR[0m[1]: [1;37mres_sorcery_config.c[0m:[1;37m334[0m [1;37msorcery_config_internal_load[0m: Contents of config file 'geolocation.conf' are invalid and cannot be parsed
+asterisk-1  | [Dec  4 10:27:22] [1;31mWARNING[0m[1]: [1;37mconfig.c[0m:[1;37m2130[0m [1;37mprocess_text_line[0m: parse error: No category context for line 310 of /etc/asterisk/geolocation.conf
+asterisk-1  | [Dec  4 10:27:22] [1;31mERROR[0m[1]: [1;37mres_sorcery_config.c[0m:[1;37m334[0m [1;37msorcery_config_internal_load[0m: Contents of config file 'geolocation.conf' are invalid and cannot be parsed
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mGEOLOC_PROFILE[0m'
+asterisk-1  | [1;30m  == [0mres_geolocation.so => ([0;33mres_geolocation Module for Asterisk[0m)
+asterisk-1  | [1;30m [0mLoading res_timing_pthread.so.
+asterisk-1  | [1;30m  == [0mres_timing_pthread.so => ([0;33mpthread Timing Interface[0m)
+asterisk-1  | [1;30m [0mLoading res_pjproject.so.
+asterisk-1  | [1;30m  == [0mres_pjproject.so => ([0;33mPJPROJECT Log and Utility Support[0m)
+asterisk-1  | [1;30m [0mLoading res_pjsip.so.
+asterisk-1  | [1;30m    -- [0mLocal IPv4 address determined to be: 172.20.0.20
+asterisk-1  | [1;30m    -- [0mLocal IPv6 address determined to be: ::1
+asterisk-1  | [1;30m  == [0mManager registered action PJSIPShowEndpoints
+asterisk-1  | [1;30m  == [0mManager registered action PJSIPShowEndpoint
+asterisk-1  | [1;30m  == [0mManager registered action PJSIPShowAuths
+asterisk-1  | [1;30m  == [0mManager registered action PJSIPShowAors
+asterisk-1  | [1;30m  == [0m'UDP+IPv4' is an available SIP transport
+asterisk-1  | [1;30m  == [0m'TCP+IPv4' is an available SIP transport
+asterisk-1  | [1;30m  == [0m'TLS+IPv4' is an available SIP transport
+asterisk-1  | [1;30m  == [0m'UDP+IPv6' is not an available SIP transport, disabling resolver support for it
+asterisk-1  | [1;30m  == [0m'TCP+IPv6' is not an available SIP transport, disabling resolver support for it
+asterisk-1  | [1;30m  == [0m'TLS+IPv6' is not an available SIP transport, disabling resolver support for it
+asterisk-1  | [1;30m  == [0mManager registered action PJSIPQualify
+asterisk-1  | [1;30m  == [0mManager registered action PJSIPShowContacts
+asterisk-1  | [1;30m  == [0mres_pjsip.so => ([0;33mBasic SIP resource[0m)
+asterisk-1  | [1;30m [0mLoading res_pjsip_authenticator_digest.so.
+asterisk-1  | [1;30m  == [0mres_pjsip_authenticator_digest.so => ([0;33mPJSIP authentication resource[0m)
+asterisk-1  | [1;30m [0mLoading res_resolver_unbound.so.
+asterisk-1  | [1;30m  == [0mRegistered DNS resolver 'unbound' with priority '100'
+asterisk-1  | [1;30m  == [0mres_resolver_unbound.so => ([0;33mUnbound DNS Resolver Support[0m)
+asterisk-1  | [1;30m [0mLoading res_pjsip_endpoint_identifier_ip.so.
+asterisk-1  | [1;30m  == [0mres_pjsip_endpoint_identifier_ip.so => ([0;33mPJSIP IP endpoint identifier[0m)
+asterisk-1  | [1;30m [0mLoading res_pjsip_endpoint_identifier_user.so.
+asterisk-1  | [1;30m  == [0mres_pjsip_endpoint_identifier_user.so => ([0;33mPJSIP username endpoint identifier[0m)
+asterisk-1  | [1;30m [0mLoading res_pjsip_registrar.so.
+asterisk-1  | [1;30m  == [0mManager registered action PJSIPShowRegistrationsInbound
+asterisk-1  | [1;30m  == [0mManager registered action PJSIPShowRegistrationInboundContactStatuses
+asterisk-1  | [1;30m  == [0mres_pjsip_registrar.so => ([0;33mPJSIP Registrar Support[0m)
+asterisk-1  | [1;30m [0mLoading res_stir_shaken.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mSTIR_SHAKEN[0m'
+asterisk-1  | [1;30m  == [0mres_stir_shaken.so => ([0;33mSTIR/SHAKEN Module for Asterisk[0m)
+asterisk-1  | [1;30m [0mLoading res_pjsip_pubsub.so.
+asterisk-1  | [1;30m  == [0mManager registered action PJSIPShowSubscriptionsInbound
+asterisk-1  | [1;30m  == [0mManager registered action PJSIPShowSubscriptionsOutbound
+asterisk-1  | [1;30m  == [0mManager registered action PJSIPShowResourceLists
+asterisk-1  | [1;30m  == [0mres_pjsip_pubsub.so => ([0;33mPJSIP event resource[0m)
+asterisk-1  | [1;30m [0mLoading res_pjsip_session.so.
+asterisk-1  | [1;30m  == [0mres_pjsip_session.so => ([0;33mPJSIP Session resource[0m)
+asterisk-1  | [1;30m [0mLoading chan_pjsip.so.
+asterisk-1  | [1;30m  == [0mRegistered RTP glue 'PJSIP'
+asterisk-1  | [1;30m  == [0mRegistered channel type 'PJSIP' (PJSIP Channel Driver)
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mPJSIP_DIAL_CONTACTS[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mPJSIP_PARSE_URI[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mPJSIP_MEDIA_OFFER[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mPJSIP_DTMF_MODE[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mPJSIP_MOH_PASSTHROUGH[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mPJSIP_SEND_SESSION_REFRESH[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mPJSIPHangup[0m'
+asterisk-1  | [1;30m  == [0mManager registered action PJSIPHangup
+asterisk-1  | [1;30m  == [0mchan_pjsip.so => ([0;33mPJSIP Channel Driver[0m)
+asterisk-1  | [1;30m [0mLoading res_pjsip_geolocation.so.
+asterisk-1  | [1;30m  == [0mres_pjsip_geolocation.so => ([0;33mres_pjsip_geolocation Module for Asterisk[0m)
+asterisk-1  | [1;30m [0mLoading res_format_attr_silk.so.
+asterisk-1  | [1;30m  == [0mRegistered format interface for codec 'silk'
+asterisk-1  | [1;30m  == [0mres_format_attr_silk.so => ([0;33mSILK Format Attribute Module[0m)
+asterisk-1  | [1;30m [0mLoading res_stun_monitor.so.
+asterisk-1  | [1;30m  == [0mres_stun_monitor.so => ([0;33mSTUN Network Monitor[0m)
+asterisk-1  | [1;30m [0mLoading res_srtp.so.
+asterisk-1  | [1;30m  == [0mlibsrtp2 2.5.0 initialized
+asterisk-1  | [1;30m  == [0mres_srtp.so => ([0;33mSecure RTP (SRTP)[0m)
+asterisk-1  | [1;30m [0mLoading res_rtp_multicast.so.
+asterisk-1  | [1;30m  == [0mRegistered RTP engine 'multicast'
+asterisk-1  | [1;30m  == [0mres_rtp_multicast.so => ([0;33mMulticast RTP Engine[0m)
+asterisk-1  | [1;30m [0mLoading res_musiconhold.so.
+asterisk-1  | [Dec  4 10:27:22] [1;31mERROR[0m[1]: [1;37mfile.c[0m:[1;37m1164[0m [1;37m__ast_file_read_dirs[0m: Error opening directory - /usr/share/asterisk/moh: No such file or directory
+asterisk-1  | [Dec  4 10:27:22] [1;31mWARNING[0m[1]: [1;37mres_musiconhold.c[0m:[1;37m2260[0m [1;37mload_module[0m: No music on hold classes configured, disabling music on hold.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mMusicOnHold[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mStartMusicOnHold[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mStopMusicOnHold[0m'
+asterisk-1  | [1;30m  == [0mres_musiconhold.so => ([0;33mMusic On Hold Resource[0m)
+asterisk-1  | [1;30m [0mLoading res_smdi.so.
+asterisk-1  | [Dec  4 10:27:22] [1;33mNOTICE[0m[1]: [1;37mres_smdi.c[0m:[1;37m1424[0m [1;37mload_module[0m: No SMDI interfaces are available to listen on, not starting SMDI listener.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mSMDI_MSG_RETRIEVE[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mSMDI_MSG[0m'
+asterisk-1  | [1;30m  == [0mres_smdi.so => ([0;33mSimplified Message Desk Interface (SMDI) Resource[0m)
+asterisk-1  | [1;30m [0mLoading res_format_attr_siren7.so.
+asterisk-1  | [1;30m  == [0mRegistered format interface for codec 'siren7'
+asterisk-1  | [1;30m  == [0mres_format_attr_siren7.so => ([0;33mSiren7 Format Attribute Module[0m)
+asterisk-1  | [1;30m [0mLoading res_crypto.so.
+asterisk-1  | [1;30m  == [0mres_crypto.so => ([0;33mCryptographic Digital Signatures[0m)
+asterisk-1  | [1;30m [0mLoading res_format_attr_vp8.so.
+asterisk-1  | [1;30m  == [0mRegistered format interface for codec 'vp8'
+asterisk-1  | [1;30m  == [0mres_format_attr_vp8.so => ([0;33mVP8 Format Attribute Module[0m)
+asterisk-1  | [1;30m [0mLoading res_format_attr_ilbc.so.
+asterisk-1  | [1;30m  == [0mRegistered format interface for codec 'ilbc'
+asterisk-1  | [1;30m  == [0mres_format_attr_ilbc.so => ([0;33miLBC Format Attribute Module[0m)
+asterisk-1  | [1;30m [0mLoading res_rtp_asterisk.so.
+asterisk-1  | [1;30m  == [0mRegistered RTP engine 'asterisk'
+asterisk-1  | [1;30m  == [0mRTP Allocating from port range 10000 -> 20000
+asterisk-1  | [1;30m  == [0mres_rtp_asterisk.so => ([0;33mAsterisk RTP Stack[0m)
+asterisk-1  | [1;30m [0mLoading res_format_attr_g729.so.
+asterisk-1  | [1;30m  == [0mRegistered format interface for codec 'g729'
+asterisk-1  | [1;30m  == [0mres_format_attr_g729.so => ([0;33mG.729 Format Attribute Module[0m)
+asterisk-1  | [1;30m [0mLoading res_http_websocket.so.
+asterisk-1  | [1;30m  == [0mWebSocket registered sub-protocol 'echo'
+asterisk-1  | [1;30m  == [0mres_http_websocket.so => ([0;33mHTTP WebSocket Support[0m)
+asterisk-1  | [1;30m [0mLoading res_xmpp.so.
+asterisk-1  | [1;30m  == [0mManager registered action JabberSend
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mJabberSend[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mJabberSendGroup[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mJabberJoin[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mJabberLeave[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mJABBER_STATUS[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mJABBER_RECEIVE[0m'
+asterisk-1  | [1;30m    -- [0mMessage technology 'xmpp' registered.
+asterisk-1  | [1;30m  == [0mres_xmpp.so => ([0;33mAsterisk XMPP Interface[0m)
+asterisk-1  | [1;30m [0mLoading res_format_attr_amr.so.
+asterisk-1  | [1;30m  == [0mRegistered format interface for codec 'amr'
+asterisk-1  | [1;30m  == [0mRegistered format interface for codec 'amrwb'
+asterisk-1  | [1;30m  == [0mres_format_attr_amr.so => ([0;33mAMR Format Attribute Module[0m)
+asterisk-1  | [1;30m [0mLoading res_format_attr_celt.so.
+asterisk-1  | [1;30m  == [0mRegistered format interface for codec 'celt'
+asterisk-1  | [1;30m  == [0mres_format_attr_celt.so => ([0;33mCELT Format Attribute Module[0m)
+asterisk-1  | [1;30m [0mLoading res_format_attr_siren14.so.
+asterisk-1  | [1;30m  == [0mRegistered format interface for codec 'siren14'
+asterisk-1  | [1;30m  == [0mres_format_attr_siren14.so => ([0;33mSiren14 Format Attribute Module[0m)
+asterisk-1  | [1;30m [0mLoading res_aeap.so.
+asterisk-1  | [1;30m  == [0mres_aeap.so => ([0;33mAsterisk External Application Protocol Module for Asterisk[0m)
+asterisk-1  | [1;30m [0mLoading res_audiosocket.so.
+asterisk-1  | [1;30m [0mLoading AudioSocket Support module
+asterisk-1  | [1;30m  == [0mres_audiosocket.so => ([0;33mAudioSocket support[0m)
+asterisk-1  | [1;30m [0mLoading res_speech.so.
+asterisk-1  | [1;30m  == [0mres_speech.so => ([0;33mGeneric Speech Recognition API[0m)
+asterisk-1  | [1;30m [0mLoading res_speech_aeap.so.
+asterisk-1  | [1;30m  == [0mRegistered speech recognition engine '_aeap_test_speech_'
+asterisk-1  | [1;30m  == [0mMade '_aeap_test_speech_' the default speech recognition engine
+asterisk-1  | [1;30m  == [0mres_speech_aeap.so => ([0;33mAsterisk External Application Speech Engine[0m)
+asterisk-1  | [1;30m [0mLoading res_phoneprov.so.
+asterisk-1  | [Dec  4 10:27:22] [1;31mWARNING[0m[1]: [1;37mres_phoneprov.c[0m:[1;37m1249[0m [1;37mget_defaults[0m: Unable to find a valid server address or name.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mPP_EACH_USER[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mPP_EACH_EXTENSION[0m'
+asterisk-1  | [1;30m  == [0mres_phoneprov.so => ([0;33mHTTP Phone Provisioning[0m)
+asterisk-1  | [1;30m [0mLoading res_pjsip_outbound_authenticator_digest.so.
+asterisk-1  | [1;30m  == [0mres_pjsip_outbound_authenticator_digest.so => ([0;33mPJSIP authentication resource[0m)
+asterisk-1  | [1;30m [0mLoading res_pjsip_aoc.so.
+asterisk-1  | [1;30m  == [0mres_pjsip_aoc.so => ([0;33mPJSIP AOC Support[0m)
+asterisk-1  | [1;30m [0mLoading res_pjsip_outbound_publish.so.
+asterisk-1  | [1;30m  == [0mres_pjsip_outbound_publish.so => ([0;33mPJSIP Outbound Publish Support[0m)
+asterisk-1  | [1;30m [0mLoading res_pjsip_pidf_digium_body_supplement.so.
+asterisk-1  | [1;30m  == [0mres_pjsip_pidf_digium_body_supplement.so => ([0;33mPJSIP PIDF Sangoma presence supplement[0m)
+asterisk-1  | [1;30m [0mLoading res_pjsip_xpidf_body_generator.so.
+asterisk-1  | [1;30m  == [0mres_pjsip_xpidf_body_generator.so => ([0;33mPJSIP Extension State PIDF Provider[0m)
+asterisk-1  | [1;30m [0mLoading res_pjsip_pidf_eyebeam_body_supplement.so.
+asterisk-1  | [1;30m  == [0mres_pjsip_pidf_eyebeam_body_supplement.so => ([0;33mPJSIP PIDF Eyebeam supplement[0m)
+asterisk-1  | [1;30m [0mLoading res_pjsip_dialog_info_body_generator.so.
+asterisk-1  | [1;30m  == [0mres_pjsip_dialog_info_body_generator.so => ([0;33mPJSIP Extension State Dialog Info+XML Provider[0m)
+asterisk-1  | [1;30m [0mLoading res_pjsip_pidf_body_generator.so.
+asterisk-1  | [1;30m  == [0mres_pjsip_pidf_body_generator.so => ([0;33mPJSIP Extension State PIDF Provider[0m)
+asterisk-1  | [1;30m [0mLoading res_pjsip_mwi_body_generator.so.
+asterisk-1  | [1;30m  == [0mres_pjsip_mwi_body_generator.so => ([0;33mPJSIP MWI resource[0m)
+asterisk-1  | [1;30m [0mLoading res_pjsip_mwi.so.
+asterisk-1  | [1;30m  == [0mres_pjsip_mwi.so => ([0;33mPJSIP MWI resource[0m)
+asterisk-1  | [1;30m [0mLoading res_pjsip_publish_asterisk.so.
+asterisk-1  | [1;30m  == [0mres_pjsip_publish_asterisk.so => ([0;33mPJSIP Asterisk Event PUBLISH Support[0m)
+asterisk-1  | [1;30m [0mLoading res_pjsip_exten_state.so.
+asterisk-1  | [1;30m  == [0mres_pjsip_exten_state.so => ([0;33mPJSIP Extension State Notifications[0m)
+asterisk-1  | [1;30m [0mLoading chan_rtp.so.
+asterisk-1  | [1;30m  == [0mRegistered RTP glue 'UnicastRTP'
+asterisk-1  | [1;30m  == [0mRegistered channel type 'MulticastRTP' (Multicast RTP Paging Channel Driver)
+asterisk-1  | [1;30m  == [0mRegistered channel type 'UnicastRTP' (Unicast RTP Media Channel Driver)
+asterisk-1  | [1;30m  == [0mchan_rtp.so => ([0;33mRTP Media Channel[0m)
+asterisk-1  | [1;30m [0mLoading chan_iax2.so.
+asterisk-1  | [1;30m  == [0mBinding IAX2 to default address 0.0.0.0:4569
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mIAX2Provision[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mIAXPEER[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mIAXVAR[0m'
+asterisk-1  | [1;30m  == [0mManager registered action IAXpeers
+asterisk-1  | [1;30m  == [0mManager registered action IAXpeerlist
+asterisk-1  | [1;30m  == [0mManager registered action IAXnetstats
+asterisk-1  | [1;30m  == [0mManager registered action IAXregistry
+asterisk-1  | [1;30m  == [0mRegistered channel type 'IAX2' (Inter Asterisk eXchange Driver (Ver 2))
+asterisk-1  | [1;30m  == [0m10 helper threads started
+asterisk-1  | [1;30m  == [0mIAX Ready and Listening
+asterisk-1  | [1;30m    -- [0mLoaded provisioning template 'default'
+asterisk-1  | [1;30m  == [0mchan_iax2.so => ([0;33mInter Asterisk eXchange (Ver 2)[0m)
+asterisk-1  | [1;30m [0mLoading chan_console.so.
+asterisk-1  | ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+asterisk-1  | ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+asterisk-1  | ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+asterisk-1  | ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+asterisk-1  | ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+asterisk-1  | ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+asterisk-1  | ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+asterisk-1  | ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM sysdefault
+asterisk-1  | ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+asterisk-1  | ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+asterisk-1  | ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+asterisk-1  | ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+asterisk-1  | ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+asterisk-1  | ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+asterisk-1  | ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+asterisk-1  | ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM sysdefault
+asterisk-1  | ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.front
+asterisk-1  | ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.rear
+asterisk-1  | ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.center_lfe
+asterisk-1  | ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.side
+asterisk-1  | ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.surround21
+asterisk-1  | ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.surround21
+asterisk-1  | ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.surround40
+asterisk-1  | ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.surround41
+asterisk-1  | ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.surround50
+asterisk-1  | ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.surround51
+asterisk-1  | ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.surround71
+asterisk-1  | ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.iec958
+asterisk-1  | ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.iec958
+asterisk-1  | ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.iec958
+asterisk-1  | ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.hdmi
+asterisk-1  | ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.hdmi
+asterisk-1  | ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.modem
+asterisk-1  | ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.modem
+asterisk-1  | ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.phoneline
+asterisk-1  | ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM cards.pcm.phoneline
+asterisk-1  | ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+asterisk-1  | ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+asterisk-1  | ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+asterisk-1  | ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+asterisk-1  | ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+asterisk-1  | ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+asterisk-1  | ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+asterisk-1  | ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+asterisk-1  | ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+asterisk-1  | ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+asterisk-1  | ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+asterisk-1  | ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+asterisk-1  | ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+asterisk-1  | ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+asterisk-1  | ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+asterisk-1  | ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM default
+asterisk-1  | ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+asterisk-1  | ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_card_id returned error: No such file or directory
+asterisk-1  | ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+asterisk-1  | ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+asterisk-1  | ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+asterisk-1  | ALSA lib conf.c:5208:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+asterisk-1  | ALSA lib conf.c:5731:(snd_config_expand) Evaluate error: No such file or directory
+asterisk-1  | ALSA lib pcm.c:2721:(snd_pcm_open_noupdate) Unknown PCM dmix
+asterisk-1  | Cannot connect to server socket err = No such file or directory
+asterisk-1  | Cannot connect to server request channel
+asterisk-1  | jack server is not running or cannot be started
+asterisk-1  | JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
+asterisk-1  | JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
+asterisk-1  | [1;30m  == [0mRegistered channel type 'Console' (Console Channel Driver)
+asterisk-1  | [1;30m  == [0mchan_console.so => ([0;33mConsole Channel Driver[0m)
+asterisk-1  | [1;30m [0mLoading chan_audiosocket.so.
+asterisk-1  | [1;30m  == [0mRegistered channel type 'AudioSocket' (AudioSocket Channel Driver)
+asterisk-1  | [1;30m  == [0mchan_audiosocket.so => ([0;33mAudioSocket Channel[0m)
+asterisk-1  | [1;30m [0mLoading res_pjsip_sdp_rtp.so.
+asterisk-1  | [1;30m  == [0mres_pjsip_sdp_rtp.so => ([0;33mPJSIP SDP RTP/AVP stream handler[0m)
+asterisk-1  | [1;30m [0mLoading res_pjsip_t38.so.
+asterisk-1  | [1;30m  == [0mres_pjsip_t38.so => ([0;33mPJSIP T.38 UDPTL Support[0m)
+asterisk-1  | [1;30m [0mLoading chan_motif.so.
+asterisk-1  | [1;30m  == [0mRegistered RTP glue 'Motif'
+asterisk-1  | [1;30m  == [0mRegistered channel type 'Motif' (Motif Jingle Channel Driver)
+asterisk-1  | [1;30m  == [0mchan_motif.so => ([0;33mMotif Jingle Channel Driver[0m)
+asterisk-1  | [1;30m [0mLoading app_audiosocket.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mAudioSocket[0m'
+asterisk-1  | [1;30m  == [0mapp_audiosocket.so => ([0;33mAudioSocket Application[0m)
+asterisk-1  | [1;30m [0mLoading res_stasis.so.
+asterisk-1  | [1;30m  == [0mMessage handler 'ari' registered.
+asterisk-1  | [1;30m  == [0mres_stasis.so => ([0;33mStasis application support[0m)
+asterisk-1  | [1;30m [0mLoading format_h263.so.
+asterisk-1  | [1;30m  == [0mRegistered file format h263, extension(s) h263
+asterisk-1  | [1;30m  == [0mformat_h263.so => ([0;33mRaw H.263 data[0m)
+asterisk-1  | [1;30m [0mLoading format_gsm.so.
+asterisk-1  | [1;30m  == [0mRegistered file format gsm, extension(s) gsm
+asterisk-1  | [1;30m  == [0mformat_gsm.so => ([0;33mRaw GSM data[0m)
+asterisk-1  | [1;30m [0mLoading res_stasis_test.so.
+asterisk-1  | [1;30m  == [0mres_stasis_test.so => ([0;33mStasis test utilities[0m)
+asterisk-1  | [1;30m [0mLoading res_ari_model.so.
+asterisk-1  | [1;30m  == [0mres_ari_model.so => ([0;33mARI Model validators[0m)
+asterisk-1  | [1;30m [0mLoading format_pcm.so.
+asterisk-1  | [1;30m  == [0mRegistered file format pcm, extension(s) pcm|ulaw|ul|mu|ulw
+asterisk-1  | [1;30m  == [0mRegistered file format alaw, extension(s) alaw|al|alw
+asterisk-1  | [1;30m  == [0mRegistered file format au, extension(s) au
+asterisk-1  | [1;30m  == [0mRegistered file format g722, extension(s) g722
+asterisk-1  | [1;30m  == [0mformat_pcm.so => ([0;33mRaw/Sun uLaw/ALaw 8KHz (PCM,PCMA,AU), G.722 16Khz[0m)
+asterisk-1  | [1;30m [0mLoading format_g719.so.
+asterisk-1  | [1;30m  == [0mRegistered file format g719, extension(s) g719
+asterisk-1  | [1;30m  == [0mformat_g719.so => ([0;33mITU G.719[0m)
+asterisk-1  | [1;30m [0mLoading res_agi.so.
+asterisk-1  | [1;30m  == [0mAGI Command 'answer' registered
+asterisk-1  | [1;30m  == [0mAGI Command 'asyncagi break' registered
+asterisk-1  | [1;30m  == [0mAGI Command 'channel status' registered
+asterisk-1  | [1;30m  == [0mAGI Command 'database del' registered
+asterisk-1  | [1;30m  == [0mAGI Command 'database deltree' registered
+asterisk-1  | [1;30m  == [0mAGI Command 'database get' registered
+asterisk-1  | [1;30m  == [0mAGI Command 'database put' registered
+asterisk-1  | [1;30m  == [0mAGI Command 'exec' registered
+asterisk-1  | [1;30m  == [0mAGI Command 'get data' registered
+asterisk-1  | [1;30m  == [0mAGI Command 'get full variable' registered
+asterisk-1  | [1;30m  == [0mAGI Command 'get option' registered
+asterisk-1  | [1;30m  == [0mAGI Command 'get variable' registered
+asterisk-1  | [1;30m  == [0mAGI Command 'hangup' registered
+asterisk-1  | [1;30m  == [0mAGI Command 'noop' registered
+asterisk-1  | [1;30m  == [0mAGI Command 'receive char' registered
+asterisk-1  | [1;30m  == [0mAGI Command 'receive text' registered
+asterisk-1  | [1;30m  == [0mAGI Command 'record file' registered
+asterisk-1  | [1;30m  == [0mAGI Command 'say alpha' registered
+asterisk-1  | [1;30m  == [0mAGI Command 'say digits' registered
+asterisk-1  | [1;30m  == [0mAGI Command 'say number' registered
+asterisk-1  | [1;30m  == [0mAGI Command 'say phonetic' registered
+asterisk-1  | [1;30m  == [0mAGI Command 'say date' registered
+asterisk-1  | [1;30m  == [0mAGI Command 'say time' registered
+asterisk-1  | [1;30m  == [0mAGI Command 'say datetime' registered
+asterisk-1  | [1;30m  == [0mAGI Command 'send image' registered
+asterisk-1  | [1;30m  == [0mAGI Command 'send text' registered
+asterisk-1  | [1;30m  == [0mAGI Command 'set autohangup' registered
+asterisk-1  | [1;30m  == [0mAGI Command 'set callerid' registered
+asterisk-1  | [1;30m  == [0mAGI Command 'set context' registered
+asterisk-1  | [1;30m  == [0mAGI Command 'set extension' registered
+asterisk-1  | [1;30m  == [0mAGI Command 'set music' registered
+asterisk-1  | [1;30m  == [0mAGI Command 'set priority' registered
+asterisk-1  | [1;30m  == [0mAGI Command 'set variable' registered
+asterisk-1  | [1;30m  == [0mAGI Command 'stream file' registered
+asterisk-1  | [1;30m  == [0mAGI Command 'control stream file' registered
+asterisk-1  | [1;30m  == [0mAGI Command 'tdd mode' registered
+asterisk-1  | [1;30m  == [0mAGI Command 'verbose' registered
+asterisk-1  | [1;30m  == [0mAGI Command 'wait for digit' registered
+asterisk-1  | [1;30m  == [0mAGI Command 'speech create' registered
+asterisk-1  | [1;30m  == [0mAGI Command 'speech set' registered
+asterisk-1  | [1;30m  == [0mAGI Command 'speech destroy' registered
+asterisk-1  | [1;30m  == [0mAGI Command 'speech load grammar' registered
+asterisk-1  | [1;30m  == [0mAGI Command 'speech unload grammar' registered
+asterisk-1  | [1;30m  == [0mAGI Command 'speech activate grammar' registered
+asterisk-1  | [1;30m  == [0mAGI Command 'speech deactivate grammar' registered
+asterisk-1  | [1;30m  == [0mAGI Command 'speech recognize' registered
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mDeadAGI[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mEAGI[0m'
+asterisk-1  | [1;30m  == [0mManager registered action AGI
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mAGI[0m'
+asterisk-1  | [1;30m  == [0mres_agi.so => ([0;33mAsterisk Gateway Interface (AGI)[0m)
+asterisk-1  | [1;30m [0mLoading app_stack.so.
+asterisk-1  | [1;30m  == [0mAGI Command 'gosub' registered
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mStackPop[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mReturn[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mGosubIf[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mGosub[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mLOCAL[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mLOCAL_PEEK[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mSTACK_PEEK[0m'
+asterisk-1  | [1;30m  == [0mapp_stack.so => ([0;33mDialplan subroutines (Gosub, Return, etc)[0m)
+asterisk-1  | [1;30m [0mLoading format_ogg_speex.so.
+asterisk-1  | [1;30m  == [0mRegistered file format ogg_speex, extension(s) spx
+asterisk-1  | [1;30m  == [0mRegistered file format ogg_speex16, extension(s) spx16
+asterisk-1  | [1;30m  == [0mRegistered file format ogg_speex32, extension(s) spx32
+asterisk-1  | [1;30m  == [0mformat_ogg_speex.so => ([0;33mOGG/Speex audio[0m)
+asterisk-1  | [1;30m [0mLoading format_g723.so.
+asterisk-1  | [1;30m  == [0mRegistered file format g723sf, extension(s) g723|g723sf
+asterisk-1  | [1;30m  == [0mformat_g723.so => ([0;33mG.723.1 Simple Timestamp File Format[0m)
+asterisk-1  | [1;30m [0mLoading func_dialplan.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mDIALPLAN_EXISTS[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mVALID_EXTEN[0m'
+asterisk-1  | [1;30m  == [0mfunc_dialplan.so => ([0;33mDialplan Context/Extension/Priority Checking Functions[0m)
+asterisk-1  | [1;30m [0mLoading format_ogg_vorbis.so.
+asterisk-1  | [1;30m  == [0mRegistered file format ogg_vorbis, extension(s) ogg
+asterisk-1  | [1;30m  == [0mformat_ogg_vorbis.so => ([0;33mOGG/Vorbis audio[0m)
+asterisk-1  | [1;30m [0mLoading format_g729.so.
+asterisk-1  | [1;30m  == [0mRegistered file format g729, extension(s) g729
+asterisk-1  | [1;30m  == [0mformat_g729.so => ([0;33mRaw G.729 data[0m)
+asterisk-1  | [1;30m [0mLoading format_siren14.so.
+asterisk-1  | [1;30m  == [0mRegistered file format siren14, extension(s) siren14
+asterisk-1  | [1;30m  == [0mformat_siren14.so => ([0;33mITU G.722.1 Annex C (Siren14, licensed from Polycom)[0m)
+asterisk-1  | [1;30m [0mLoading format_wav.so.
+asterisk-1  | [1;30m  == [0mRegistered file format wav, extension(s) wav
+asterisk-1  | [1;30m  == [0mRegistered file format wav16, extension(s) wav16
+asterisk-1  | [1;30m  == [0mformat_wav.so => ([0;33mMicrosoft WAV/WAV16 format (8kHz/16kHz Signed Linear)[0m)
+asterisk-1  | [1;30m [0mLoading res_hep.so.
+asterisk-1  | [1;30m  == [0mres_hep.so => ([0;33mHEPv3 API[0m)
+asterisk-1  | [1;30m [0mLoading format_vp8.so.
+asterisk-1  | [1;30m  == [0mRegistered file format VP8, extension(s) vp8
+asterisk-1  | [1;30m  == [0mformat_vp8.so => ([0;33mRaw VP8 data[0m)
+asterisk-1  | [1;30m [0mLoading format_vox.so.
+asterisk-1  | [1;30m  == [0mRegistered file format vox, extension(s) vox
+asterisk-1  | [1;30m  == [0mformat_vox.so => ([0;33mDialogic VOX (ADPCM) File Format[0m)
+asterisk-1  | [1;30m [0mLoading format_h264.so.
+asterisk-1  | [1;30m  == [0mRegistered file format h264, extension(s) h264
+asterisk-1  | [1;30m  == [0mformat_h264.so => ([0;33mRaw H.264 data[0m)
+asterisk-1  | [1;30m [0mLoading format_wav_gsm.so.
+asterisk-1  | [1;30m  == [0mRegistered file format wav49, extension(s) WAV|wav49
+asterisk-1  | [1;30m  == [0mformat_wav_gsm.so => ([0;33mMicrosoft WAV format (Proprietary GSM)[0m)
+asterisk-1  | [1;30m [0mLoading res_adsi.so.
+asterisk-1  | [1;30m  == [0mres_adsi.so => ([0;33mADSI Resource[0m)
+asterisk-1  | [1;30m [0mLoading format_ilbc.so.
+asterisk-1  | [1;30m  == [0mRegistered file format iLBC, extension(s) ilbc
+asterisk-1  | [1;30m  == [0mformat_ilbc.so => ([0;33mRaw iLBC data[0m)
+asterisk-1  | [1;30m [0mLoading format_g726.so.
+asterisk-1  | [1;30m  == [0mRegistered file format g726-40, extension(s) g726-40
+asterisk-1  | [1;30m  == [0mRegistered file format g726-32, extension(s) g726-32
+asterisk-1  | [1;30m  == [0mRegistered file format g726-24, extension(s) g726-24
+asterisk-1  | [1;30m  == [0mRegistered file format g726-16, extension(s) g726-16
+asterisk-1  | [1;30m  == [0mformat_g726.so => ([0;33mRaw G.726 (16/24/32/40kbps) data[0m)
+asterisk-1  | [1;30m [0mLoading res_fax.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mSendFAX[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mReceiveFAX[0m'
+asterisk-1  | [1;30m  == [0mManager registered action FAXSessions
+asterisk-1  | [1;30m  == [0mManager registered action FAXSession
+asterisk-1  | [1;30m  == [0mManager registered action FAXStats
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mFAXOPT[0m'
+asterisk-1  | [1;30m  == [0mres_fax.so => ([0;33mGeneric FAX Applications[0m)
+asterisk-1  | [1;30m [0mLoading format_sln.so.
+asterisk-1  | [1;30m  == [0mRegistered file format sln, extension(s) sln|slin|raw
+asterisk-1  | [1;30m  == [0mRegistered file format sln12, extension(s) sln12
+asterisk-1  | [1;30m  == [0mRegistered file format sln16, extension(s) sln16
+asterisk-1  | [1;30m  == [0mRegistered file format sln24, extension(s) sln24
+asterisk-1  | [1;30m  == [0mRegistered file format sln32, extension(s) sln32
+asterisk-1  | [1;30m  == [0mRegistered file format sln44, extension(s) sln44
+asterisk-1  | [1;30m  == [0mRegistered file format sln48, extension(s) sln48
+asterisk-1  | [1;30m  == [0mRegistered file format sln96, extension(s) sln96
+asterisk-1  | [1;30m  == [0mRegistered file format sln192, extension(s) sln192
+asterisk-1  | [1;30m  == [0mformat_sln.so => ([0;33mRaw Signed Linear Audio support (SLN) 8khz-192khz[0m)
+asterisk-1  | [1;30m [0mLoading format_ogg_opus_open_source.so.
+asterisk-1  | [1;30m  == [0mRegistered file format ogg_opus, extension(s) opus
+asterisk-1  | [1;30m  == [0mformat_ogg_opus_open_source.so => ([0;33mOGG/Opus audio[0m)
+asterisk-1  | [1;30m [0mLoading format_siren7.so.
+asterisk-1  | [1;30m  == [0mRegistered file format siren7, extension(s) siren7
+asterisk-1  | [1;30m  == [0mformat_siren7.so => ([0;33mITU G.722.1 (Siren7, licensed from Polycom)[0m)
+asterisk-1  | [1;30m [0mLoading res_pjsip_empty_info.so.
+asterisk-1  | [1;30m  == [0mres_pjsip_empty_info.so => ([0;33mPJSIP Empty INFO Support[0m)
+asterisk-1  | [1;30m [0mLoading res_pjsip_phoneprov_provider.so.
+asterisk-1  | [1;30m  == [0mres_pjsip_phoneprov_provider.so => ([0;33mPJSIP Phoneprov Provider[0m)
+asterisk-1  | [1;30m [0mLoading res_pjsip_logger.so.
+asterisk-1  | [1;30m  == [0mres_pjsip_logger.so => ([0;33mPJSIP Packet Logger[0m)
+asterisk-1  | [1;30m [0mLoading res_pjsip_sips_contact.so.
+asterisk-1  | [1;30m  == [0mres_pjsip_sips_contact.so => ([0;33mUAC SIPS Contact support[0m)
+asterisk-1  | [1;30m [0mLoading res_pjsip_transport_websocket.so.
+asterisk-1  | [1;30m  == [0mWebSocket registered sub-protocol 'sip'
+asterisk-1  | [1;30m  == [0mres_pjsip_transport_websocket.so => ([0;33mPJSIP WebSocket Transport Support[0m)
+asterisk-1  | [1;30m [0mLoading res_pjsip_one_touch_record_info.so.
+asterisk-1  | [1;30m  == [0mres_pjsip_one_touch_record_info.so => ([0;33mPJSIP INFO One Touch Recording Support[0m)
+asterisk-1  | [1;30m [0mLoading res_pjsip_path.so.
+asterisk-1  | [1;30m  == [0mres_pjsip_path.so => ([0;33mPJSIP Path Header Support[0m)
+asterisk-1  | [1;30m [0mLoading res_pjsip_caller_id.so.
+asterisk-1  | [1;30m  == [0mres_pjsip_caller_id.so => ([0;33mPJSIP Caller ID Support[0m)
+asterisk-1  | [1;30m [0mLoading res_pjsip_diversion.so.
+asterisk-1  | [1;30m  == [0mres_pjsip_diversion.so => ([0;33mPJSIP Add Diversion Header Support[0m)
+asterisk-1  | [1;30m [0mLoading res_ari.so.
+asterisk-1  | [Dec  4 10:27:22] [1;31mERROR[0m[1]: [1;37mari/config.c[0m:[1;37m312[0m [1;37mprocess_config[0m: No configured users for ARI
+asterisk-1  | [1;30m  == [0mres_ari.so => ([0;33mAsterisk RESTful Interface[0m)
+asterisk-1  | [1;30m [0mLoading res_stasis_recording.so.
+asterisk-1  | [1;30m  == [0mres_stasis_recording.so => ([0;33mStasis application recording support[0m)
+asterisk-1  | [1;30m [0mLoading res_pjsip_messaging.so.
+asterisk-1  | [1;30m    -- [0mMessage technology 'pjsip' registered.
+asterisk-1  | [1;30m  == [0mres_pjsip_messaging.so => ([0;33mPJSIP Messaging Support[0m)
+asterisk-1  | [1;30m [0mLoading res_pjsip_acl.so.
+asterisk-1  | [1;30m  == [0mres_pjsip_acl.so => ([0;33mPJSIP ACL Resource[0m)
+asterisk-1  | [1;30m [0mLoading res_pjsip_notify.so.
+asterisk-1  | [1;30m  == [0mManager registered action PJSIPNotify
+asterisk-1  | [1;30m  == [0mres_pjsip_notify.so => ([0;33mCLI/AMI PJSIP NOTIFY Support[0m)
+asterisk-1  | [1;30m [0mLoading res_pjsip_dlg_options.so.
+asterisk-1  | [1;30m  == [0mres_pjsip_dlg_options.so => ([0;33mSIP OPTIONS in dialog handler[0m)
+asterisk-1  | [1;30m [0mLoading res_pjsip_history.so.
+asterisk-1  | [1;30m  == [0mres_pjsip_history.so => ([0;33mPJSIP History[0m)
+asterisk-1  | [1;30m [0mLoading res_pjsip_header_funcs.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mPJSIP_HEADER[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mPJSIP_HEADERS[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mPJSIP_RESPONSE_HEADER[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mPJSIP_RESPONSE_HEADERS[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mPJSIP_HEADER_PARAM[0m'
+asterisk-1  | [1;30m  == [0mres_pjsip_header_funcs.so => ([0;33mPJSIP Header Functions[0m)
+asterisk-1  | [1;30m [0mLoading res_pjsip_rfc3326.so.
+asterisk-1  | [1;30m  == [0mres_pjsip_rfc3326.so => ([0;33mPJSIP RFC3326 Support[0m)
+asterisk-1  | [1;30m [0mLoading res_pjsip_rfc3329.so.
+asterisk-1  | [1;30m  == [0mres_pjsip_rfc3329.so => ([0;33mPJSIP RFC3329 Support (partial)[0m)
+asterisk-1  | [1;30m [0mLoading res_pjsip_dtmf_info.so.
+asterisk-1  | [1;30m  == [0mres_pjsip_dtmf_info.so => ([0;33mPJSIP DTMF INFO Support[0m)
+asterisk-1  | [1;30m [0mLoading res_pjsip_nat.so.
+asterisk-1  | [1;30m  == [0mres_pjsip_nat.so => ([0;33mPJSIP NAT Support[0m)
+asterisk-1  | [1;30m [0mLoading res_pjsip_outbound_registration.so.
+asterisk-1  | [1;30m  == [0mManager registered action PJSIPUnregister
+asterisk-1  | [1;30m  == [0mManager registered action PJSIPRegister
+asterisk-1  | [1;30m  == [0mManager registered action PJSIPShowRegistrationsOutbound
+asterisk-1  | [1;30m  == [0mres_pjsip_outbound_registration.so => ([0;33mPJSIP Outbound Registration Support[0m)
+asterisk-1  | [1;30m [0mLoading res_pjsip_send_to_voicemail.so.
+asterisk-1  | [1;30m  == [0mres_pjsip_send_to_voicemail.so => ([0;33mPJSIP REFER Send to Voicemail Support[0m)
+asterisk-1  | [1;30m [0mLoading res_pjsip_refer.so.
+asterisk-1  | [1;30m    -- [0mRefer technology 'pjsip' registered.
+asterisk-1  | [1;30m  == [0mres_pjsip_refer.so => ([0;33mPJSIP Blind and Attended Transfer Support[0m)
+asterisk-1  | [1;30m [0mLoading sounds.
+asterisk-1  | [1;30m  == [0msounds => ([0;33mSounds Index[0m)
+asterisk-1  | [1;30m [0mLoading func_devstate.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mDEVICE_STATE[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mHINT[0m'
+asterisk-1  | [1;30m  == [0mfunc_devstate.so => ([0;33mGets or sets a device state in the dialplan[0m)
+asterisk-1  | [1;30m [0mLoading res_calendar.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mCALENDAR_BUSY[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mCALENDAR_EVENT[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mCALENDAR_QUERY[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mCALENDAR_QUERY_RESULT[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mCALENDAR_WRITE[0m'
+asterisk-1  | [1;30m  == [0mres_calendar.so => ([0;33mAsterisk Calendar integration[0m)
+asterisk-1  | [1;30m [0mLoading app_agent_pool.so.
+asterisk-1  | [1;30m  == [0mManager registered action Agents
+asterisk-1  | [1;30m  == [0mManager registered action AgentLogoff
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mAGENT[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mAgentLogin[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mAgentRequest[0m'
+asterisk-1  | [1;30m  == [0mapp_agent_pool.so => ([0;33mCall center agent pool applications[0m)
+asterisk-1  | [1;30m [0mLoading codec_speex.so.
+asterisk-1  | [1;30m    -- [0mCODEC SPEEX: Setting Quality to 3
+asterisk-1  | [1;30m    -- [0mCODEC SPEEX: Setting Complexity to 2
+asterisk-1  | [1;30m    -- [0mCODEC SPEEX: Perceptual Enhancement Mode. [on]
+asterisk-1  | [1;30m    -- [0mCODEC SPEEX: VAD Mode. [on]
+asterisk-1  | [1;30m    -- [0mCODEC SPEEX: VBR Mode. [on]
+asterisk-1  | [1;30m    -- [0mCODEC SPEEX: Disabling ABR
+asterisk-1  | [1;30m    -- [0mCODEC SPEEX: Setting VBR Quality to 4.000000
+asterisk-1  | [1;30m    -- [0mCODEC SPEEX: DTX Mode. [off]
+asterisk-1  | [1;30m    -- [0mCODEC SPEEX: Preprocessing. [off]
+asterisk-1  | [1;30m    -- [0mCODEC SPEEX: Preprocessor VAD. [off]
+asterisk-1  | [1;30m    -- [0mCODEC SPEEX: Preprocessor AGC. [off]
+asterisk-1  | [1;30m    -- [0mCODEC SPEEX: Setting preprocessor AGC Level to 8000.000000
+asterisk-1  | [1;30m    -- [0mCODEC SPEEX: Preprocessor Denoise. [off]
+asterisk-1  | [1;30m    -- [0mCODEC SPEEX: Preprocessor Dereverb. [off]
+asterisk-1  | [1;30m    -- [0mCODEC SPEEX: Setting preprocessor Dereverb Decay to 0.400000
+asterisk-1  | [1;30m    -- [0mCODEC SPEEX: Setting preprocessor Dereverb Level to 0.300000
+asterisk-1  | [1;30m    -- [0mCODEC SPEEX: Experimental RTCP Feedback. [off]
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mspeextolin[0m' from codec speex to slin, table cost, 900000, computational cost 485
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mlintospeex[0m' from codec slin to speex, table cost, 600000, computational cost 4415
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mspeexwbtolin16[0m' from codec speex to slin, table cost, 900000, computational cost 936
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mlin16tospeexwb[0m' from codec slin to speex, table cost, 600000, computational cost 6161
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mspeexuwbtolin32[0m' from codec speex to slin, table cost, 900000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mlin32tospeexuwb[0m' from codec slin to speex, table cost, 600000, computational cost 999999
+asterisk-1  | [1;30m  == [0mcodec_speex.so => ([0;33mSpeex Coder/Decoder[0m)
+asterisk-1  | [1;30m [0mLoading func_jitterbuffer.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mJITTERBUFFER[0m'
+asterisk-1  | [1;30m  == [0mfunc_jitterbuffer.so => ([0;33mJitter buffer for read side of channel.[0m)
+asterisk-1  | [1;30m [0mLoading app_confbridge.so.
+asterisk-1  | [Dec  4 10:27:22] [1;33mNOTICE[0m[1]: [1;37mconfbridge/conf_config_parser.c[0m:[1;37m2386[0m [1;37mverify_default_profiles[0m: Adding default_menu menu to app_confbridge
+asterisk-1  | [1;30m  == [0mRegistered channel type 'CBRec' (Conference Bridge Recording Channel)
+asterisk-1  | [1;30m  == [0mRegistered channel type 'CBAnn' (Conference Bridge Announcing Channel)
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mConfBridge[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mConfKick[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mCONFBRIDGE[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mCONFBRIDGE_INFO[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mCONFBRIDGE_CHANNELS[0m'
+asterisk-1  | [1;30m  == [0mManager registered action ConfbridgeList
+asterisk-1  | [1;30m  == [0mManager registered action ConfbridgeListRooms
+asterisk-1  | [1;30m  == [0mManager registered action ConfbridgeMute
+asterisk-1  | [1;30m  == [0mManager registered action ConfbridgeUnmute
+asterisk-1  | [1;30m  == [0mManager registered action ConfbridgeKick
+asterisk-1  | [1;30m  == [0mManager registered action ConfbridgeUnlock
+asterisk-1  | [1;30m  == [0mManager registered action ConfbridgeLock
+asterisk-1  | [1;30m  == [0mManager registered action ConfbridgeStartRecord
+asterisk-1  | [1;30m  == [0mManager registered action ConfbridgeStopRecord
+asterisk-1  | [1;30m  == [0mManager registered action ConfbridgeSetSingleVideoSrc
+asterisk-1  | [1;30m  == [0mapp_confbridge.so => ([0;33mConference Bridge Application[0m)
+asterisk-1  | [1;30m [0mLoading res_parking.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mPark[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mParkedCall[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mParkAndAnnounce[0m'
+asterisk-1  | [1;30m  == [0mManager registered action Parkinglots
+asterisk-1  | [1;30m  == [0mManager registered action ParkedCalls
+asterisk-1  | [1;30m  == [0mManager registered action Park
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mPARK_GET_CHANNEL[0m'
+asterisk-1  | [1;30m  == [0mres_parking.so => ([0;33mCall Parking Resource[0m)
+asterisk-1  | [1;30m [0mLoading res_mwi_devstate.so.
+asterisk-1  | [1;30m  == [0mres_mwi_devstate.so => ([0;33mMWI Device State Subscriptions[0m)
+asterisk-1  | [1;30m [0mLoading func_presencestate.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mPRESENCE_STATE[0m'
+asterisk-1  | [1;30m  == [0mfunc_presencestate.so => ([0;33mGets or sets a presence state in the dialplan[0m)
+asterisk-1  | [1;30m [0mLoading res_calendar_exchange.so.
+asterisk-1  | [1;30m  == [0mRegistered calendar type 'exchange' (MS Exchange calendars)
+asterisk-1  | [1;30m  == [0mres_calendar_exchange.so => ([0;33mAsterisk MS Exchange Calendar Integration[0m)
+asterisk-1  | [1;30m [0mLoading res_calendar_icalendar.so.
+asterisk-1  | [1;30m  == [0mRegistered calendar type 'ical' (iCalendar .ics calendars)
+asterisk-1  | [1;30m  == [0mres_calendar_icalendar.so => ([0;33mAsterisk iCalendar .ics file integration[0m)
+asterisk-1  | [1;30m [0mLoading res_calendar_ews.so.
+asterisk-1  | [1;30m  == [0mRegistered calendar type 'ews' (MS Exchange Web Service calendars)
+asterisk-1  | [1;30m  == [0mres_calendar_ews.so => ([0;33mAsterisk MS Exchange Web Service Calendar Integration[0m)
+asterisk-1  | [1;30m [0mLoading res_calendar_caldav.so.
+asterisk-1  | [1;30m  == [0mRegistered calendar type 'caldav' (CalDAV calendars)
+asterisk-1  | [1;30m  == [0mres_calendar_caldav.so => ([0;33mAsterisk CalDAV Calendar Integration[0m)
+asterisk-1  | [1;30m [0mLoading cdr_radius.so.
+asterisk-1  | [Dec  4 10:27:22] [1;33mNOTICE[0m[1]: [1;37mcdr_radius.c[0m:[1;37m264[0m [1;37mload_module[0m: Cannot load radiusclient-ng configuration file /etc/radiusclient-ng/radiusclient.conf.
+asterisk-1  | [1;30m [0mLoading cel_manager.so.
+asterisk-1  | [1;30m  == [0mcel_manager.so => ([0;33mAsterisk Manager Interface CEL Backend[0m)
+asterisk-1  | [1;30m [0mLoading cdr_sqlite3_custom.so.
+asterisk-1  | [1;30m [0mLoading cdr_odbc.so.
+asterisk-1  | [1;30m  == [0mcdr_odbc.so => ([0;33mODBC CDR Backend[0m)
+asterisk-1  | [1;30m [0mLoading cel_sqlite3_custom.so.
+asterisk-1  | [1;30m [0mLoading cdr_csv.so.
+asterisk-1  | [1;30m  == [0mcdr_csv.so => ([0;33mComma Separated Values CDR Backend[0m)
+asterisk-1  | [1;30m [0mLoading cdr_manager.so.
+asterisk-1  | [1;30m  == [0mcdr_manager.so => ([0;33mAsterisk Manager Interface CDR Backend[0m)
+asterisk-1  | [1;30m [0mLoading cdr_pgsql.so.
+asterisk-1  | [Dec  4 10:27:22] [1;33mNOTICE[0m[1]: [1;37mcdr_pgsql.c[0m:[1;37m541[0m [1;37mconfig_module[0m: cdr_pgsql configuration contains no global section, skipping module load.
+asterisk-1  | [1;30m [0mLoading cdr_adaptive_odbc.so.
+asterisk-1  | [1;30m  == [0mcdr_adaptive_odbc.so => ([0;33mAdaptive ODBC CDR backend[0m)
+asterisk-1  | [1;30m [0mLoading cdr_tds.so.
+asterisk-1  | [1;30m [0mLoading cdr_custom.so.
+asterisk-1  | [1;30m  == [0mcdr_custom.so => ([0;33mCustomizable Comma Separated Values CDR Backend[0m)
+asterisk-1  | [1;30m [0mLoading cel_radius.so.
+asterisk-1  | [Dec  4 10:27:22] [1;33mNOTICE[0m[1]: [1;37mcel_radius.c[0m:[1;37m234[0m [1;37mload_module[0m: Cannot load radiusclient-ng configuration file /etc/radiusclient-ng/radiusclient.conf.
+asterisk-1  | [1;30m [0mLoading cel_custom.so.
+asterisk-1  | [Dec  4 10:27:22] [1;33mNOTICE[0m[1]: [1;37mcel_custom.c[0m:[1;37m92[0m [1;37mload_config[0m: No mappings found in cel_custom.conf. Not logging CEL to custom CSVs.
+asterisk-1  | [1;30m [0mAdded CEL CSV mapping for 0 files.
+asterisk-1  | [1;30m  == [0mcel_custom.so => ([0;33mCustomizable Comma Separated Values CEL Backend[0m)
+asterisk-1  | [1;30m [0mLoading cel_pgsql.so.
+asterisk-1  | [Dec  4 10:27:22] [1;31mWARNING[0m[1]: [1;37mcel_pgsql.c[0m:[1;37m463[0m [1;37mprocess_my_load_module[0m: CEL pgsql config file missing global section.
+asterisk-1  | [1;30m  == [0mcel_pgsql.so => ([0;33mPostgreSQL CEL Backend[0m)
+asterisk-1  | [1;30m [0mLoading cel_tds.so.
+asterisk-1  | [Dec  4 10:27:22] [1;33mNOTICE[0m[1]: [1;37mcel_tds.c[0m:[1;37m447[0m [1;37mtds_load_module[0m: cel_tds has no global category, nothing to configure.
+asterisk-1  | [Dec  4 10:27:22] [1;31mWARNING[0m[1]: [1;37mcel_tds.c[0m:[1;37m552[0m [1;37mload_module[0m: cel_tds module had config problems; declining load
+asterisk-1  | [1;30m [0mLoading cel_odbc.so.
+asterisk-1  | [1;30m  == [0mcel_odbc.so => ([0;33mODBC CEL backend[0m)
+asterisk-1  | [1;30m [0mLoading app_if.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mIf[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mElseIf[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mEndIf[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mElse[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mExitIf[0m'
+asterisk-1  | [1;30m  == [0mapp_if.so => ([0;33mIf Branch and Conditional Execution[0m)
+asterisk-1  | [1;30m [0mLoading func_scramble.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mSCRAMBLE[0m'
+asterisk-1  | [1;30m  == [0mfunc_scramble.so => ([0;33mFrequency inverting voice scrambler[0m)
+asterisk-1  | [1;30m [0mLoading codec_codec2.so.
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mcodec2tolin[0m' from codec codec2 to slin, table cost, 900000, computational cost 1431
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mlintocodec2[0m' from codec slin to codec2, table cost, 600000, computational cost 2614
+asterisk-1  | [1;30m  == [0mcodec_codec2.so => ([0;33mCodec 2 Coder/Decoder[0m)
+asterisk-1  | [1;30m [0mLoading app_mp3.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mMP3Player[0m'
+asterisk-1  | [1;30m  == [0mapp_mp3.so => ([0;33mSilly MP3 Application[0m)
+asterisk-1  | [1;30m [0mLoading app_page.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mPage[0m'
+asterisk-1  | [1;30m  == [0mapp_page.so => ([0;33mPage Multiple Phones[0m)
+asterisk-1  | [1;30m [0mLoading app_bridgewait.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mBridgeWait[0m'
+asterisk-1  | [1;30m  == [0mapp_bridgewait.so => ([0;33mPlace the channel into a holding bridge application[0m)
+asterisk-1  | [1;30m [0mLoading func_shell.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mSHELL[0m'
+asterisk-1  | [1;30m  == [0mfunc_shell.so => ([0;33mCollects the output generated by a command executed by the system shell[0m)
+asterisk-1  | [1;30m [0mLoading app_senddtmf.so.
+asterisk-1  | [1;30m  == [0mManager registered action PlayDTMF
+asterisk-1  | [1;30m  == [0mManager registered action SendFlash
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mSendDTMF[0m'
+asterisk-1  | [1;30m  == [0mapp_senddtmf.so => ([0;33mSend DTMF digits Application[0m)
+asterisk-1  | [1;30m [0mLoading app_originate.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mOriginate[0m'
+asterisk-1  | [1;30m  == [0mapp_originate.so => ([0;33mOriginate call[0m)
+asterisk-1  | [1;30m [0mLoading func_base64.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mBASE64_ENCODE[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mBASE64_DECODE[0m'
+asterisk-1  | [1;30m  == [0mfunc_base64.so => ([0;33mbase64 encode/decode dialplan functions[0m)
+asterisk-1  | [1;30m [0mLoading app_waitforsilence.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mWaitForSilence[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mWaitForNoise[0m'
+asterisk-1  | [1;30m  == [0mapp_waitforsilence.so => ([0;33mWait For Silence/Noise[0m)
+asterisk-1  | [1;30m [0mLoading res_mutestream.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mMUTEAUDIO[0m'
+asterisk-1  | [1;30m  == [0mManager registered action MuteAudio
+asterisk-1  | [1;30m  == [0mres_mutestream.so => ([0;33mMute audio stream resources[0m)
+asterisk-1  | [1;30m [0mLoading func_timeout.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mTIMEOUT[0m'
+asterisk-1  | [1;30m  == [0mfunc_timeout.so => ([0;33mChannel timeout dialplan functions[0m)
+asterisk-1  | [1;30m [0mLoading res_realtime.so.
+asterisk-1  | [1;30m  == [0mres_realtime.so => ([0;33mRealtime Data Lookup/Rewrite[0m)
+asterisk-1  | [1;30m [0mLoading app_voicemail_imap.so.
+asterisk-1  | [Dec  4 10:27:22] [1;31mERROR[0m[1]: [1;37mapp_voicemail_imap.c[0m:[1;37m2944[0m [1;37minboxcount2[0m: Couldn't find mailbox 1234 in context default
+asterisk-1  | [Dec  4 10:27:22] [1;31mERROR[0m[1]: [1;37mapp_voicemail_imap.c[0m:[1;37m2944[0m [1;37minboxcount2[0m: Couldn't find mailbox 1234 in context devices@myaliases
+asterisk-1  | [Dec  4 10:27:22] [1;31mERROR[0m[1]: [1;37mapp_voicemail_imap.c[0m:[1;37m2944[0m [1;37minboxcount2[0m: Couldn't find mailbox 1234 in context other
+asterisk-1  | [1;30m    -- [0mNo voicemail provider registered.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mVoiceMail[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mVoiceMailMain[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mVMAuthenticate[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mVoiceMailPlayMsg[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mVMSayName[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mVM_INFO[0m'
+asterisk-1  | [1;30m  == [0mManager registered action VoicemailUsersList
+asterisk-1  | [1;30m  == [0mManager registered action VoicemailUserStatus
+asterisk-1  | [1;30m  == [0mManager registered action VoicemailRefresh
+asterisk-1  | [1;30m  == [0mManager registered action VoicemailBoxSummary
+asterisk-1  | [1;30m  == [0mManager registered action VoicemailMove
+asterisk-1  | [1;30m  == [0mManager registered action VoicemailRemove
+asterisk-1  | [1;30m  == [0mManager registered action VoicemailForward
+asterisk-1  | [1;30m  == [0mapp_voicemail_imap.so => ([0;33mComedian Mail (Voicemail System) with IMAP Storage[0m)
+asterisk-1  | [1;30m [0mLoading func_enum.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mENUMRESULT[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mENUMQUERY[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mENUMLOOKUP[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mTXTCIDNAME[0m'
+asterisk-1  | [1;30m  == [0mfunc_enum.so => ([0;33mENUM related dialplan functions[0m)
+asterisk-1  | [1;30m [0mLoading pbx_spool.so.
+asterisk-1  | [1;30m  == [0mpbx_spool.so => ([0;33mOutgoing Spool Support[0m)
+asterisk-1  | [1;30m [0mLoading func_volume.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mVOLUME[0m'
+asterisk-1  | [1;30m  == [0mfunc_volume.so => ([0;33mTechnology independent volume control[0m)
+asterisk-1  | [1;30m [0mLoading func_md5.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mMD5[0m'
+asterisk-1  | [1;30m  == [0mfunc_md5.so => ([0;33mMD5 digest dialplan functions[0m)
+asterisk-1  | [1;30m [0mLoading app_softhangup.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mSoftHangup[0m'
+asterisk-1  | [1;30m  == [0mapp_softhangup.so => ([0;33mHangs up the requested channel[0m)
+asterisk-1  | [1;30m [0mLoading app_blind_transfer.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mBlindTransfer[0m'
+asterisk-1  | [1;30m  == [0mapp_blind_transfer.so => ([0;33mBlind transfer channel to the given destination[0m)
+asterisk-1  | [1;30m [0mLoading func_pitchshift.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mPITCH_SHIFT[0m'
+asterisk-1  | [1;30m  == [0mfunc_pitchshift.so => ([0;33mAudio Effects Dialplan Functions[0m)
+asterisk-1  | [1;30m [0mLoading func_cdr.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mCDR[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mCDR_PROP[0m'
+asterisk-1  | [1;30m  == [0mfunc_cdr.so => ([0;33mCall Detail Record (CDR) dialplan functions[0m)
+asterisk-1  | [1;30m [0mLoading app_chanisavail.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mChanIsAvail[0m'
+asterisk-1  | [1;30m  == [0mapp_chanisavail.so => ([0;33mCheck channel availability[0m)
+asterisk-1  | [1;30m [0mLoading codec_resample.so.
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 8000khz -> 12000khz[0m' from codec slin to slin, table cost, 800000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 8000khz -> 16000khz[0m' from codec slin to slin, table cost, 800000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 8000khz -> 24000khz[0m' from codec slin to slin, table cost, 800000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 8000khz -> 32000khz[0m' from codec slin to slin, table cost, 800000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 8000khz -> 44100khz[0m' from codec slin to slin, table cost, 800000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 8000khz -> 48000khz[0m' from codec slin to slin, table cost, 800000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 8000khz -> 96000khz[0m' from codec slin to slin, table cost, 800000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 8000khz -> 192000khz[0m' from codec slin to slin, table cost, 800000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 12000khz -> 8000khz[0m' from codec slin to slin, table cost, 850000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 12000khz -> 16000khz[0m' from codec slin to slin, table cost, 800000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 12000khz -> 24000khz[0m' from codec slin to slin, table cost, 800000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 12000khz -> 32000khz[0m' from codec slin to slin, table cost, 800000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 12000khz -> 44100khz[0m' from codec slin to slin, table cost, 800000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 12000khz -> 48000khz[0m' from codec slin to slin, table cost, 800000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 12000khz -> 96000khz[0m' from codec slin to slin, table cost, 800000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 12000khz -> 192000khz[0m' from codec slin to slin, table cost, 800000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 16000khz -> 8000khz[0m' from codec slin to slin, table cost, 850000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 16000khz -> 12000khz[0m' from codec slin to slin, table cost, 850000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 16000khz -> 24000khz[0m' from codec slin to slin, table cost, 800000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 16000khz -> 32000khz[0m' from codec slin to slin, table cost, 800000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 16000khz -> 44100khz[0m' from codec slin to slin, table cost, 800000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 16000khz -> 48000khz[0m' from codec slin to slin, table cost, 800000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 16000khz -> 96000khz[0m' from codec slin to slin, table cost, 800000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 16000khz -> 192000khz[0m' from codec slin to slin, table cost, 800000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 24000khz -> 8000khz[0m' from codec slin to slin, table cost, 850000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 24000khz -> 12000khz[0m' from codec slin to slin, table cost, 850000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 24000khz -> 16000khz[0m' from codec slin to slin, table cost, 850000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 24000khz -> 32000khz[0m' from codec slin to slin, table cost, 800000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 24000khz -> 44100khz[0m' from codec slin to slin, table cost, 800000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 24000khz -> 48000khz[0m' from codec slin to slin, table cost, 800000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 24000khz -> 96000khz[0m' from codec slin to slin, table cost, 800000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 24000khz -> 192000khz[0m' from codec slin to slin, table cost, 800000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 32000khz -> 8000khz[0m' from codec slin to slin, table cost, 850000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 32000khz -> 12000khz[0m' from codec slin to slin, table cost, 850000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 32000khz -> 16000khz[0m' from codec slin to slin, table cost, 850000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 32000khz -> 24000khz[0m' from codec slin to slin, table cost, 850000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 32000khz -> 44100khz[0m' from codec slin to slin, table cost, 800000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 32000khz -> 48000khz[0m' from codec slin to slin, table cost, 800000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 32000khz -> 96000khz[0m' from codec slin to slin, table cost, 800000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 32000khz -> 192000khz[0m' from codec slin to slin, table cost, 800000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 44100khz -> 8000khz[0m' from codec slin to slin, table cost, 850000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 44100khz -> 12000khz[0m' from codec slin to slin, table cost, 850000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 44100khz -> 16000khz[0m' from codec slin to slin, table cost, 850000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 44100khz -> 24000khz[0m' from codec slin to slin, table cost, 850000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 44100khz -> 32000khz[0m' from codec slin to slin, table cost, 850000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 44100khz -> 48000khz[0m' from codec slin to slin, table cost, 800000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 44100khz -> 96000khz[0m' from codec slin to slin, table cost, 800000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 44100khz -> 192000khz[0m' from codec slin to slin, table cost, 800000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 48000khz -> 8000khz[0m' from codec slin to slin, table cost, 850000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 48000khz -> 12000khz[0m' from codec slin to slin, table cost, 850000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 48000khz -> 16000khz[0m' from codec slin to slin, table cost, 850000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 48000khz -> 24000khz[0m' from codec slin to slin, table cost, 850000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 48000khz -> 32000khz[0m' from codec slin to slin, table cost, 850000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 48000khz -> 44100khz[0m' from codec slin to slin, table cost, 850000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 48000khz -> 96000khz[0m' from codec slin to slin, table cost, 800000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 48000khz -> 192000khz[0m' from codec slin to slin, table cost, 800000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 96000khz -> 8000khz[0m' from codec slin to slin, table cost, 850000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 96000khz -> 12000khz[0m' from codec slin to slin, table cost, 850000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 96000khz -> 16000khz[0m' from codec slin to slin, table cost, 850000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 96000khz -> 24000khz[0m' from codec slin to slin, table cost, 850000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 96000khz -> 32000khz[0m' from codec slin to slin, table cost, 850000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 96000khz -> 44100khz[0m' from codec slin to slin, table cost, 850000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 96000khz -> 48000khz[0m' from codec slin to slin, table cost, 850000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 96000khz -> 192000khz[0m' from codec slin to slin, table cost, 800000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 192000khz -> 8000khz[0m' from codec slin to slin, table cost, 850000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 192000khz -> 12000khz[0m' from codec slin to slin, table cost, 850000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 192000khz -> 16000khz[0m' from codec slin to slin, table cost, 850000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 192000khz -> 24000khz[0m' from codec slin to slin, table cost, 850000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 192000khz -> 32000khz[0m' from codec slin to slin, table cost, 850000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 192000khz -> 44100khz[0m' from codec slin to slin, table cost, 850000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 192000khz -> 48000khz[0m' from codec slin to slin, table cost, 850000, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mslin 192000khz -> 96000khz[0m' from codec slin to slin, table cost, 850000, computational cost 999999
+asterisk-1  | [1;30m  == [0mcodec_resample.so => ([0;33mSLIN Resampling Codec[0m)
+asterisk-1  | [1;30m [0mLoading func_groupcount.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mGROUP_COUNT[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mGROUP_MATCH_COUNT[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mGROUP_LIST[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mGROUP[0m'
+asterisk-1  | [1;30m  == [0mfunc_groupcount.so => ([0;33mChannel group dialplan functions[0m)
+asterisk-1  | [1;30m [0mLoading app_attended_transfer.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mAttendedTransfer[0m'
+asterisk-1  | [1;30m  == [0mapp_attended_transfer.so => ([0;33mAttended transfer to the given extension[0m)
+asterisk-1  | [1;30m [0mLoading func_odbc.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mODBC_FETCH[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mODBCFinish[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mODBC_SQL[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mODBC_ANTISOLICIT[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mODBC_PRESENCE[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mSQL_ESC[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mSQL_ESC_BACKSLASHES[0m'
+asterisk-1  | [1;30m  == [0mfunc_odbc.so => ([0;33mODBC lookups[0m)
+asterisk-1  | [1;30m [0mLoading codec_g722.so.
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mg722tolin[0m' from codec g722 to slin, table cost, 960000, computational cost 213
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mlintog722[0m' from codec slin to g722, table cost, 825000, computational cost 475
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mg722tolin16[0m' from codec g722 to slin, table cost, 900000, computational cost 421
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mlin16tog722[0m' from codec slin to g722, table cost, 600000, computational cost 842
+asterisk-1  | [1;30m  == [0mcodec_g722.so => ([0;33mITU G.722-64kbps G722 Transcoder[0m)
+asterisk-1  | [1;30m [0mLoading func_export.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mEXPORT[0m'
+asterisk-1  | [1;30m  == [0mfunc_export.so => ([0;33mSet variables and functions on other channels[0m)
+asterisk-1  | [1;30m [0mLoading app_privacy.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mPrivacyManager[0m'
+asterisk-1  | [1;30m  == [0mapp_privacy.so => ([0;33mRequire phone number to be entered, if no CallerID sent[0m)
+asterisk-1  | [1;30m [0mLoading codec_a_mu.so.
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35malawtoulaw[0m' from codec alaw to ulaw, table cost, 915000, computational cost 14
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mulawtoalaw[0m' from codec ulaw to alaw, table cost, 915000, computational cost 14
+asterisk-1  | [1;30m  == [0mcodec_a_mu.so => ([0;33mA-law and Mulaw direct Coder/Decoder[0m)
+asterisk-1  | [1;30m [0mLoading app_speech_utils.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mSpeechCreate[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mSpeechLoadGrammar[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mSpeechUnloadGrammar[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mSpeechActivateGrammar[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mSpeechDeactivateGrammar[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mSpeechStart[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mSpeechBackground[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mSpeechDestroy[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mSpeechProcessingSound[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mSPEECH[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mSPEECH_SCORE[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mSPEECH_TEXT[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mSPEECH_GRAMMAR[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mSPEECH_ENGINE[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mSPEECH_RESULTS_TYPE[0m'
+asterisk-1  | [1;30m  == [0mapp_speech_utils.so => ([0;33mDialplan Speech Applications[0m)
+asterisk-1  | [1;30m [0mLoading app_celgenuserevent.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mCELGenUserEvent[0m'
+asterisk-1  | [1;30m  == [0mapp_celgenuserevent.so => ([0;33mGenerate an User-Defined CEL event[0m)
+asterisk-1  | [1;30m [0mLoading res_security_log.so.
+asterisk-1  | [1;30m    -- [0mSecurity Logging Enabled
+asterisk-1  | [1;30m  == [0mres_security_log.so => ([0;33mSecurity Event Logging[0m)
+asterisk-1  | [1;30m [0mLoading app_echo.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mEcho[0m'
+asterisk-1  | [1;30m  == [0mapp_echo.so => ([0;33mSimple Echo Application[0m)
+asterisk-1  | [1;30m [0mLoading func_version.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mVERSION[0m'
+asterisk-1  | [1;30m  == [0mfunc_version.so => ([0;33mGet Asterisk Version/Build Info[0m)
+asterisk-1  | [1;30m [0mLoading app_mf.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mReceiveMF[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mSendMF[0m'
+asterisk-1  | [1;30m  == [0mManager registered action PlayMF
+asterisk-1  | [1;30m  == [0mapp_mf.so => ([0;33mMF Sender and Receiver Applications[0m)
+asterisk-1  | [1;30m [0mLoading app_playback.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mPlayback[0m'
+asterisk-1  | [1;30m  == [0mapp_playback.so => ([0;33mSound File Playback Application[0m)
+asterisk-1  | [1;30m [0mLoading app_chanspy.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mChanSpy[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mExtenSpy[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mDAHDIScan[0m'
+asterisk-1  | [1;30m  == [0mapp_chanspy.so => ([0;33mListen to the audio of an active channel[0m)
+asterisk-1  | [1;30m [0mLoading app_verbose.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mLog[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mVerbose[0m'
+asterisk-1  | [1;30m  == [0mapp_verbose.so => ([0;33mSend verbose output[0m)
+asterisk-1  | [1;30m [0mLoading app_stream_echo.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mStreamEcho[0m'
+asterisk-1  | [1;30m  == [0mapp_stream_echo.so => ([0;33mStream Echo Application[0m)
+asterisk-1  | [1;30m [0mLoading codec_alaw.so.
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35malawtolin[0m' from codec alaw to slin, table cost, 900000, computational cost 32
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mlintoalaw[0m' from codec slin to alaw, table cost, 600000, computational cost 14
+asterisk-1  | [1;30m  == [0mcodec_alaw.so => ([0;33mA-law Coder/Decoder[0m)
+asterisk-1  | [1;30m [0mLoading bridge_native_rtp.so.
+asterisk-1  | [1;30m  == [0mRegistered bridge technology native_rtp
+asterisk-1  | [1;30m  == [0mbridge_native_rtp.so => ([0;33mNative RTP bridging module[0m)
+asterisk-1  | [1;30m [0mLoading func_lock.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mLOCK[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mTRYLOCK[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mUNLOCK[0m'
+asterisk-1  | [1;30m  == [0mfunc_lock.so => ([0;33mDialplan mutexes[0m)
+asterisk-1  | [1;30m [0mLoading func_cut.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mCUT[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mSORT[0m'
+asterisk-1  | [1;30m  == [0mfunc_cut.so => ([0;33mCut out information from a string[0m)
+asterisk-1  | [1;30m [0mLoading func_uri.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mURIDECODE[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mURIENCODE[0m'
+asterisk-1  | [1;30m  == [0mfunc_uri.so => ([0;33mURI encode/decode dialplan functions[0m)
+asterisk-1  | [1;30m [0mLoading func_periodic_hook.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mPERIODIC_HOOK[0m'
+asterisk-1  | [1;30m  == [0mfunc_periodic_hook.so => ([0;33mPeriodic dialplan hooks.[0m)
+asterisk-1  | [1;30m [0mLoading app_mixmonitor.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mMixMonitor[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mStopMixMonitor[0m'
+asterisk-1  | [1;30m  == [0mManager registered action MixMonitorMute
+asterisk-1  | [1;30m  == [0mManager registered action MixMonitor
+asterisk-1  | [1;30m  == [0mManager registered action StopMixMonitor
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mMIXMONITOR[0m'
+asterisk-1  | [1;30m  == [0mapp_mixmonitor.so => ([0;33mMixed Audio Monitoring Application[0m)
+asterisk-1  | [1;30m [0mLoading app_sendtext.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mSendText[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mReceiveText[0m'
+asterisk-1  | [1;30m  == [0mapp_sendtext.so => ([0;33mSend and Receive Text Applications[0m)
+asterisk-1  | [1;30m [0mLoading app_minivm.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mMinivmRecord[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mMinivmGreet[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mMinivmNotify[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mMinivmDelete[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mMinivmAccMess[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mMinivmMWI[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mMINIVMACCOUNT[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mMINIVMCOUNTER[0m'
+asterisk-1  | [1;30m  == [0mapp_minivm.so => ([0;33mMini VoiceMail (A minimal Voicemail e-mail System)[0m)
+asterisk-1  | [1;30m [0mLoading func_holdintercept.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mHOLD_INTERCEPT[0m'
+asterisk-1  | [1;30m  == [0mfunc_holdintercept.so => ([0;33mHold interception dialplan function[0m)
+asterisk-1  | [1;30m [0mLoading app_userevent.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mUserEvent[0m'
+asterisk-1  | [1;30m  == [0mapp_userevent.so => ([0;33mCustom User Event Application[0m)
+asterisk-1  | [1;30m [0mLoading app_waitforcond.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mWaitForCondition[0m'
+asterisk-1  | [1;30m  == [0mapp_waitforcond.so => ([0;33mWait until condition is true[0m)
+asterisk-1  | [1;30m [0mLoading bridge_builtin_interval_features.so.
+asterisk-1  | [1;30m  == [0mbridge_builtin_interval_features.so => ([0;33mBuilt in bridging interval features[0m)
+asterisk-1  | [1;30m [0mLoading app_festival.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mFestival[0m'
+asterisk-1  | [1;30m  == [0mapp_festival.so => ([0;33mSimple Festival Interface[0m)
+asterisk-1  | [1;30m [0mLoading app_transfer.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mTransfer[0m'
+asterisk-1  | [1;30m  == [0mapp_transfer.so => ([0;33mTransfers a caller to another extension[0m)
+asterisk-1  | [1;30m [0mLoading func_sorcery.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mAST_SORCERY[0m'
+asterisk-1  | [1;30m  == [0mfunc_sorcery.so => ([0;33mGet a field from a sorcery object[0m)
+asterisk-1  | [1;30m [0mLoading app_adsiprog.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mADSIProg[0m'
+asterisk-1  | [1;30m  == [0mapp_adsiprog.so => ([0;33mAsterisk ADSI Programming Application[0m)
+asterisk-1  | [1;30m [0mLoading app_getcpeid.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mGetCPEID[0m'
+asterisk-1  | [1;30m  == [0mapp_getcpeid.so => ([0;33mGet ADSI CPE ID[0m)
+asterisk-1  | [1;30m [0mLoading func_vmcount.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mVMCOUNT[0m'
+asterisk-1  | [1;30m  == [0mfunc_vmcount.so => ([0;33mIndicator for whether a voice mailbox has messages in a given folder.[0m)
+asterisk-1  | [1;30m [0mLoading func_extstate.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mEXTENSION_STATE[0m'
+asterisk-1  | [1;30m  == [0mfunc_extstate.so => ([0;33mGets an extension's state in the dialplan[0m)
+asterisk-1  | [1;30m [0mLoading func_sprintf.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mSPRINTF[0m'
+asterisk-1  | [1;30m  == [0mfunc_sprintf.so => ([0;33mSPRINTF dialplan function[0m)
+asterisk-1  | [1;30m [0mLoading res_format_attr_h264.so.
+asterisk-1  | [1;30m  == [0mRegistered format interface for codec 'h264'
+asterisk-1  | [1;30m  == [0mres_format_attr_h264.so => ([0;33mH.264 Format Attribute Module[0m)
+asterisk-1  | [1;30m [0mLoading app_morsecode.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mMorsecode[0m'
+asterisk-1  | [1;30m  == [0mapp_morsecode.so => ([0;33mMorse code[0m)
+asterisk-1  | [1;30m [0mLoading app_cdr.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mNoCDR[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mResetCDR[0m'
+asterisk-1  | [1;30m  == [0mapp_cdr.so => ([0;33mTell Asterisk to not maintain a CDR for the current call[0m)
+asterisk-1  | [1;30m [0mLoading res_limit.so.
+asterisk-1  | [1;30m  == [0mres_limit.so => ([0;33mResource limits[0m)
+asterisk-1  | [1;30m [0mLoading func_sayfiles.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mSAYFILES[0m'
+asterisk-1  | [1;30m  == [0mfunc_sayfiles.so => ([0;33mSay application files[0m)
+asterisk-1  | [1;30m [0mLoading app_voicemail.so.
+asterisk-1  | [Dec  4 10:27:22] [1;31mWARNING[0m[26]: [1;37mapp_voicemail_imap.c[0m:[1;37m2581[0m [1;37m__messagecount[0m: Couldn't find mailbox 1234 in context default
+asterisk-1  | [Dec  4 10:27:22] [1;31mWARNING[0m[26]: [1;37mapp_voicemail_imap.c[0m:[1;37m2581[0m [1;37m__messagecount[0m: Couldn't find mailbox 1234 in context devices@myaliases
+asterisk-1  | [Dec  4 10:27:22] [1;31mWARNING[0m[26]: [1;37mapp_voicemail_imap.c[0m:[1;37m2581[0m [1;37m__messagecount[0m: Couldn't find mailbox 1234 in context other
+asterisk-1  | [Dec  4 10:27:22] [1;31mWARNING[0m[1]: [1;37mpbx_app.c[0m:[1;37m115[0m [1;37mast_register_application2[0m: Already have an application 'VoiceMail'
+asterisk-1  | [Dec  4 10:27:22] [1;31mWARNING[0m[1]: [1;37mpbx_app.c[0m:[1;37m115[0m [1;37mast_register_application2[0m: Already have an application 'VoiceMailMain'
+asterisk-1  | [Dec  4 10:27:22] [1;31mWARNING[0m[1]: [1;37mpbx_app.c[0m:[1;37m115[0m [1;37mast_register_application2[0m: Already have an application 'VMAuthenticate'
+asterisk-1  | [Dec  4 10:27:22] [1;31mWARNING[0m[1]: [1;37mpbx_app.c[0m:[1;37m115[0m [1;37mast_register_application2[0m: Already have an application 'VoiceMailPlayMsg'
+asterisk-1  | [Dec  4 10:27:22] [1;31mWARNING[0m[1]: [1;37mpbx_app.c[0m:[1;37m115[0m [1;37mast_register_application2[0m: Already have an application 'VMSayName'
+asterisk-1  | [Dec  4 10:27:22] [1;31mERROR[0m[1]: [1;37mpbx_functions.c[0m:[1;37m394[0m [1;37m__ast_custom_function_register[0m: Function VM_INFO already registered.
+asterisk-1  | [Dec  4 10:27:22] [1;31mWARNING[0m[1]: [1;37mmanager.c[0m:[1;37m8014[0m [1;37mast_manager_register_struct[0m: Manager: Action 'VoicemailUsersList' already registered
+asterisk-1  | [Dec  4 10:27:22] [1;31mWARNING[0m[1]: [1;37mmanager.c[0m:[1;37m8014[0m [1;37mast_manager_register_struct[0m: Manager: Action 'VoicemailUserStatus' already registered
+asterisk-1  | [Dec  4 10:27:22] [1;31mWARNING[0m[1]: [1;37mmanager.c[0m:[1;37m8014[0m [1;37mast_manager_register_struct[0m: Manager: Action 'VoicemailRefresh' already registered
+asterisk-1  | [Dec  4 10:27:22] [1;31mWARNING[0m[1]: [1;37mmanager.c[0m:[1;37m8014[0m [1;37mast_manager_register_struct[0m: Manager: Action 'VoicemailBoxSummary' already registered
+asterisk-1  | [Dec  4 10:27:22] [1;31mWARNING[0m[1]: [1;37mmanager.c[0m:[1;37m8014[0m [1;37mast_manager_register_struct[0m: Manager: Action 'VoicemailMove' already registered
+asterisk-1  | [Dec  4 10:27:22] [1;31mWARNING[0m[1]: [1;37mmanager.c[0m:[1;37m8014[0m [1;37mast_manager_register_struct[0m: Manager: Action 'VoicemailRemove' already registered
+asterisk-1  | [Dec  4 10:27:22] [1;31mWARNING[0m[1]: [1;37mmanager.c[0m:[1;37m8014[0m [1;37mast_manager_register_struct[0m: Manager: Action 'VoicemailForward' already registered
+asterisk-1  | [Dec  4 10:27:22] [1;31mERROR[0m[1]: [1;37mapp_voicemail.c[0m:[1;37m15897[0m [1;37mload_module[0m: Failure registering applications, functions or tests
+asterisk-1  | [1;30m  == [0mUnregistered application 'VoiceMail'
+asterisk-1  | [1;30m  == [0mUnregistered application 'VoiceMailMain'
+asterisk-1  | [1;30m  == [0mUnregistered application 'VMAuthenticate'
+asterisk-1  | [1;30m  == [0mUnregistered application 'VoiceMailPlayMsg'
+asterisk-1  | [1;30m  == [0mUnregistered application 'VMSayName'
+asterisk-1  | [1;30m  == [0mManager unregistered action VoicemailUsersList
+asterisk-1  | [1;30m  == [0mManager unregistered action VoicemailUserStatus
+asterisk-1  | [1;30m  == [0mManager unregistered action VoicemailRefresh
+asterisk-1  | [1;30m  == [0mManager unregistered action VoicemailBoxSummary
+asterisk-1  | [1;30m  == [0mManager unregistered action VoicemailMove
+asterisk-1  | [1;30m  == [0mManager unregistered action VoicemailRemove
+asterisk-1  | [1;30m  == [0mManager unregistered action VoicemailForward
+asterisk-1  | [1;30m [0mLoading app_directed_pickup.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mPickup[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mPickupChan[0m'
+asterisk-1  | [1;30m  == [0mapp_directed_pickup.so => ([0;33mDirected Call Pickup Application[0m)
+asterisk-1  | [1;30m [0mLoading bridge_holding.so.
+asterisk-1  | [1;30m  == [0mRegistered bridge technology holding_bridge
+asterisk-1  | [1;30m  == [0mbridge_holding.so => ([0;33mHolding bridge module[0m)
+asterisk-1  | [1;30m [0mLoading func_iconv.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mICONV[0m'
+asterisk-1  | [1;30m  == [0mfunc_iconv.so => ([0;33mCharset conversions[0m)
+asterisk-1  | [1;30m [0mLoading app_milliwatt.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mMilliwatt[0m'
+asterisk-1  | [1;30m  == [0mapp_milliwatt.so => ([0;33mDigital Milliwatt (mu-law) Test Application[0m)
+asterisk-1  | [1;30m [0mLoading func_srv.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mSRVQUERY[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mSRVRESULT[0m'
+asterisk-1  | [1;30m  == [0mfunc_srv.so => ([0;33mSRV related dialplan functions[0m)
+asterisk-1  | [1;30m [0mLoading app_db.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mDBdeltree[0m'
+asterisk-1  | [1;30m  == [0mapp_db.so => ([0;33mDatabase Access Functions[0m)
+asterisk-1  | [1;30m [0mLoading bridge_softmix.so.
+asterisk-1  | [1;30m  == [0mRegistered bridge technology softmix
+asterisk-1  | [1;30m  == [0mbridge_softmix.so => ([0;33mMulti-party software based channel mixing[0m)
+asterisk-1  | [1;30m [0mLoading app_while.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mWhile[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mEndWhile[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mExitWhile[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mContinueWhile[0m'
+asterisk-1  | [1;30m  == [0mapp_while.so => ([0;33mWhile Loops and Conditional Execution[0m)
+asterisk-1  | [1;30m [0mLoading chan_unistim.so.
+asterisk-1  | [Dec  4 10:27:22] [1;31mERROR[0m[1]: [1;37mchan_unistim.c[0m:[1;37m6861[0m [1;37mreload_config[0m: Unable to load config unistim.conf
+asterisk-1  | [1;30m [0mLoading func_callerid.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mCALLERID[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mCONNECTEDLINE[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mREDIRECTING[0m'
+asterisk-1  | [1;30m  == [0mfunc_callerid.so => ([0;33mParty ID related dialplan functions (Caller-ID, Connected-line, Redirecting)[0m)
+asterisk-1  | [1;30m [0mLoading res_clialiases.so.
+asterisk-1  | [1;30m  == [0mAliased CLI command 'hangup request' to 'channel request hangup'
+asterisk-1  | [1;30m  == [0mAliased CLI command 'originate' to 'channel originate'
+asterisk-1  | [1;30m  == [0mAliased CLI command 'help' to 'core show help'
+asterisk-1  | [1;30m  == [0mAliased CLI command 'pri intense debug span' to 'pri set debug intense span'
+asterisk-1  | [1;30m  == [0mAliased CLI command 'reload' to 'module reload'
+asterisk-1  | [1;30m  == [0mAliased CLI command 'pjsip reload' to 'module reload res_pjsip.so res_pjsip_authenticator_digest.so res_pjsip_endpoint_identifier_ip.so res_pjsip_mwi.so res_pjsip_notify.so res_pjsip_outbound_publish.so res_pjsip_publish_asterisk.so res_pjsip_outbound_registration.so'
+asterisk-1  | [1;30m  == [0mres_clialiases.so => ([0;33mCLI Aliases[0m)
+asterisk-1  | [1;30m [0mLoading app_sayunixtime.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mSayUnixTime[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mDateTime[0m'
+asterisk-1  | [1;30m  == [0mapp_sayunixtime.so => ([0;33mSay time[0m)
+asterisk-1  | [1;30m [0mLoading func_db.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mDB[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mDB_EXISTS[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mDB_DELETE[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mDB_KEYS[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mDB_KEYCOUNT[0m'
+asterisk-1  | [1;30m  == [0mfunc_db.so => ([0;33mDatabase (astdb) related dialplan functions[0m)
+asterisk-1  | [1;30m [0mLoading app_signal.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mSignal[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mWaitForSignal[0m'
+asterisk-1  | [1;30m  == [0mapp_signal.so => ([0;33mChannel Signaling Applications[0m)
+asterisk-1  | [1;30m [0mLoading app_sf.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mReceiveSF[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mSendSF[0m'
+asterisk-1  | [1;30m  == [0mapp_sf.so => ([0;33mSF Sender and Receiver Applications[0m)
+asterisk-1  | [1;30m [0mLoading app_dictate.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mDictate[0m'
+asterisk-1  | [1;30m  == [0mapp_dictate.so => ([0;33mVirtual Dictation Machine[0m)
+asterisk-1  | [1;30m [0mLoading app_forkcdr.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mForkCDR[0m'
+asterisk-1  | [1;30m  == [0mapp_forkcdr.so => ([0;33mFork The CDR into 2 separate entities[0m)
+asterisk-1  | [1;30m [0mLoading app_dtmfstore.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mStoreDTMF[0m'
+asterisk-1  | [1;30m  == [0mapp_dtmfstore.so => ([0;33mTechnology independent async DTMF storage[0m)
+asterisk-1  | [1;30m [0mLoading func_blacklist.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mBLACKLIST[0m'
+asterisk-1  | [1;30m  == [0mfunc_blacklist.so => ([0;33mLook up Caller*ID name/number from blacklist database[0m)
+asterisk-1  | [1;30m [0mLoading app_followme.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mFollowMe[0m'
+asterisk-1  | [1;30m  == [0mapp_followme.so => ([0;33mFind-Me/Follow-Me Application[0m)
+asterisk-1  | [1;30m [0mLoading app_controlplayback.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mControlPlayback[0m'
+asterisk-1  | [1;30m  == [0mManager registered action ControlPlayback
+asterisk-1  | [1;30m  == [0mapp_controlplayback.so => ([0;33mControl Playback Application[0m)
+asterisk-1  | [1;30m [0mLoading func_dialgroup.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mDIALGROUP[0m'
+asterisk-1  | [1;30m  == [0mfunc_dialgroup.so => ([0;33mDialgroup dialplan function[0m)
+asterisk-1  | [1;30m [0mLoading app_authenticate.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mAuthenticate[0m'
+asterisk-1  | [1;30m  == [0mapp_authenticate.so => ([0;33mAuthentication Application[0m)
+asterisk-1  | [1;30m [0mLoading app_directory.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mDirectory[0m'
+asterisk-1  | [1;30m  == [0mapp_directory.so => ([0;33mExtension Directory[0m)
+asterisk-1  | [1;30m [0mLoading pbx_lua.so.
+asterisk-1  | [1;30m    -- [0mIncluding switch 'Lua/' in context 'default'
+asterisk-1  | [1;30m    -- [0mIncluding switch 'Lua/' in context 'public'
+asterisk-1  | [1;30m    -- [0mIncluding switch 'Lua/' in context 'demo'
+asterisk-1  | [1;30m    -- [0mIncluding switch 'Lua/' in context 'local'
+asterisk-1  | [1;30m    -- [0mTime to scan old dialplan and merge leftovers back into the new: 0.000018 sec
+asterisk-1  | [1;30m    -- [0mTime to restore hints and swap in new dialplan: 0.000002 sec
+asterisk-1  | [1;30m    -- [0mTime to delete the old dialplan: 0.000005 sec
+asterisk-1  | [1;30m    -- [0mTotal time merge_contexts_delete: 0.000025 sec
+asterisk-1  | [1;30m    -- [0mpbx_lua successfully loaded 2 contexts (enable debug for details).
+asterisk-1  | [1;30m  == [0mpbx_lua.so => ([0;33mLua PBX Switch[0m)
+asterisk-1  | [1;30m [0mLoading func_module.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mIFMODULE[0m'
+asterisk-1  | [1;30m  == [0mfunc_module.so => ([0;33mChecks if Asterisk module is loaded in memory[0m)
+asterisk-1  | [1;30m [0mLoading app_zapateller.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mZapateller[0m'
+asterisk-1  | [1;30m  == [0mapp_zapateller.so => ([0;33mBlock Telemarketers with Special Information Tone[0m)
+asterisk-1  | [1;30m [0mLoading app_sms.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mSMS[0m'
+asterisk-1  | [1;30m  == [0mapp_sms.so => ([0;33mSMS/PSTN handler[0m)
+asterisk-1  | [1;30m [0mLoading func_callcompletion.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mCALLCOMPLETION[0m'
+asterisk-1  | [1;30m  == [0mfunc_callcompletion.so => ([0;33mCall Control Configuration Function[0m)
+asterisk-1  | [1;30m [0mLoading func_sysinfo.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mSYSINFO[0m'
+asterisk-1  | [1;30m  == [0mfunc_sysinfo.so => ([0;33mSystem information related functions[0m)
+asterisk-1  | [1;30m [0mLoading res_clioriginate.so.
+asterisk-1  | [1;30m  == [0mres_clioriginate.so => ([0;33mCall origination and redirection from the CLI[0m)
+asterisk-1  | [1;30m [0mLoading app_amd.so.
+asterisk-1  | [1;30m    -- [0mAMD defaults: initialSilence [2500] greeting [1500] afterGreetingSilence [800] totalAnalysisTime [5000] minimumWordLength [100] betweenWordsSilence [50] maximumNumberOfWords [2] silenceThreshold [256] maximumWordLength [5000]
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mAMD[0m'
+asterisk-1  | [1;30m  == [0mapp_amd.so => ([0;33mAnswering Machine Detection Application[0m)
+asterisk-1  | [1;30m [0mLoading app_waitforring.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mWaitForRing[0m'
+asterisk-1  | [1;30m  == [0mapp_waitforring.so => ([0;33mWaits until first ring after time[0m)
+asterisk-1  | [1;30m [0mLoading func_hangupcause.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mHANGUPCAUSE[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mHANGUPCAUSE_KEYS[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mHangupCauseClear[0m'
+asterisk-1  | [1;30m  == [0mfunc_hangupcause.so => ([0;33mHANGUPCAUSE related functions and applications[0m)
+asterisk-1  | [1;30m [0mLoading func_global.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mGLOBAL[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mGLOBAL_DELETE[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mGLOBAL_EXISTS[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mSHARED[0m'
+asterisk-1  | [1;30m  == [0mfunc_global.so => ([0;33mVariable dialplan functions[0m)
+asterisk-1  | [1;30m [0mLoading pbx_loopback.so.
+asterisk-1  | [1;30m  == [0mpbx_loopback.so => ([0;33mLoopback Switch[0m)
+asterisk-1  | [1;30m [0mLoading func_talkdetect.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mTALK_DETECT[0m'
+asterisk-1  | [1;30m  == [0mfunc_talkdetect.so => ([0;33mTalk detection dialplan function[0m)
+asterisk-1  | [1;30m [0mLoading func_frame_trace.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mFRAME_TRACE[0m'
+asterisk-1  | [1;30m  == [0mfunc_frame_trace.so => ([0;33mFrame Trace for internal ast_frame debugging.[0m)
+asterisk-1  | [1;30m [0mLoading codec_opus_open_source.so.
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mopustolin[0m' from codec opus to slin, table cost, 900000, computational cost 651
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mlintoopus[0m' from codec slin to opus, table cost, 600000, computational cost 5993
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mopustolin12[0m' from codec opus to slin, table cost, 899999, computational cost 638
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mlin12toopus[0m' from codec slin to opus, table cost, 599999, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mopustolin16[0m' from codec opus to slin, table cost, 899998, computational cost 474
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mlin16toopus[0m' from codec slin to opus, table cost, 599998, computational cost 12717
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mopustolin24[0m' from codec opus to slin, table cost, 899996, computational cost 745
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mlin24toopus[0m' from codec slin to opus, table cost, 599996, computational cost 999999
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mopustolin48[0m' from codec opus to slin, table cost, 899992, computational cost 989
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mlin48toopus[0m' from codec slin to opus, table cost, 599992, computational cost 999999
+asterisk-1  | [1;30m  == [0mcodec_opus_open_source.so => ([0;33mOpus Coder/Decoder[0m)
+asterisk-1  | [1;30m [0mLoading func_realtime.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mREALTIME[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mREALTIME_STORE[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mREALTIME_DESTROY[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mREALTIME_FIELD[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mREALTIME_HASH[0m'
+asterisk-1  | [1;30m  == [0mfunc_realtime.so => ([0;33mRead/Write/Store/Destroy values from a RealTime repository[0m)
+asterisk-1  | [1;30m [0mLoading codec_adpcm.so.
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35madpcmtolin[0m' from codec adpcm to slin, table cost, 900000, computational cost 49
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mlintoadpcm[0m' from codec slin to adpcm, table cost, 600000, computational cost 78
+asterisk-1  | [1;30m  == [0mcodec_adpcm.so => ([0;33mAdaptive Differential PCM Coder/Decoder[0m)
+asterisk-1  | [1;30m [0mLoading app_system.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mTrySystem[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mSystem[0m'
+asterisk-1  | [1;30m  == [0mapp_system.so => ([0;33mGeneric System() application[0m)
+asterisk-1  | [1;30m [0mLoading func_logic.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mISNULL[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mSET[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mEXISTS[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mIF[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mIFTIME[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mIMPORT[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mDELETE[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mVARIABLE_EXISTS[0m'
+asterisk-1  | [1;30m  == [0mfunc_logic.so => ([0;33mLogical dialplan functions[0m)
+asterisk-1  | [1;30m [0mLoading chan_bridge_media.so.
+asterisk-1  | [1;30m  == [0mRegistered channel type 'Announcer' (Bridge Media Announcing Channel Driver)
+asterisk-1  | [1;30m  == [0mRegistered channel type 'Recorder' (Bridge Media Recording Channel Driver)
+asterisk-1  | [1;30m  == [0mchan_bridge_media.so => ([0;33mBridge Media Channel Driver[0m)
+asterisk-1  | [1;30m [0mLoading app_broadcast.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mBroadcast[0m'
+asterisk-1  | [1;30m  == [0mapp_broadcast.so => ([0;33mChannel Audio Broadcasting[0m)
+asterisk-1  | [1;30m [0mLoading pbx_dundi.so.
+asterisk-1  | [Dec  4 10:27:22] [1;31mERROR[0m[1]: [1;37mpbx_dundi.c[0m:[1;37m4986[0m [1;37mset_config[0m: Unable to load config dundi.conf
+asterisk-1  | [1;30m [0mLoading app_jack.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mJACK[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mJACK_HOOK[0m'
+asterisk-1  | [1;30m  == [0mapp_jack.so => ([0;33mJACK Interface[0m)
+asterisk-1  | [1;30m [0mLoading res_snmp.so.
+asterisk-1  | [1;30m [0mLoading [Sub]Agent Module
+asterisk-1  | [1;30m  == [0mres_snmp.so => ([0;33mSNMP [Sub]Agent for Asterisk[0m)
+asterisk-1  | [1;30m [0mLoading codec_g726.so.
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mg726tolin[0m' from codec g726 to slin, table cost, 900000, computational cost 237
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mlintog726[0m' from codec slin to g726, table cost, 600000, computational cost 1485
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mg726aal2tolin[0m' from codec g726aal2 to slin, table cost, 900000, computational cost 218
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mlintog726aal2[0m' from codec slin to g726aal2, table cost, 600000, computational cost 1462
+asterisk-1  | [1;30m  == [0mcodec_g726.so => ([0;33mITU G.726-32kbps G726 Transcoder[0m)
+asterisk-1  | [1;30m [0mLoading func_frame_drop.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mFRAME_DROP[0m'
+asterisk-1  | [1;30m  == [0mfunc_frame_drop.so => ([0;33mFunction to drop frames on a channel.[0m)
+asterisk-1  | [1;30m [0mLoading bridge_builtin_features.so.
+asterisk-1  | [1;30m  == [0mbridge_builtin_features.so => ([0;33mBuilt in bridging features[0m)
+asterisk-1  | [1;30m [0mLoading app_channelredirect.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mChannelRedirect[0m'
+asterisk-1  | [1;30m  == [0mapp_channelredirect.so => ([0;33mRedirects a given channel to a dialplan target[0m)
+asterisk-1  | [1;30m [0mLoading res_http_post.so.
+asterisk-1  | [1;30m  == [0mres_http_post.so => ([0;33mHTTP POST support[0m)
+asterisk-1  | [1;30m [0mLoading func_speex.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mAGC[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mDENOISE[0m'
+asterisk-1  | [1;30m  == [0mfunc_speex.so => ([0;33mNoise reduction and Automatic Gain Control (AGC)[0m)
+asterisk-1  | [1;30m [0mLoading app_macro.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mMacroExit[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mMacroIf[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mMacroExclusive[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mMacro[0m'
+asterisk-1  | [1;30m  == [0mapp_macro.so => ([0;33mExtension Macros[0m)
+asterisk-1  | [1;30m [0mLoading res_convert.so.
+asterisk-1  | [1;30m  == [0mres_convert.so => ([0;33mFile format conversion CLI command[0m)
+asterisk-1  | [1;30m [0mLoading app_playtones.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mPlayTones[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mStopPlayTones[0m'
+asterisk-1  | [1;30m  == [0mapp_playtones.so => ([0;33mPlaytones Application[0m)
+asterisk-1  | [1;30m [0mLoading res_format_attr_h263.so.
+asterisk-1  | [1;30m  == [0mRegistered format interface for codec 'h263'
+asterisk-1  | [1;30m  == [0mRegistered format interface for codec 'h263p'
+asterisk-1  | [1;30m  == [0mres_format_attr_h263.so => ([0;33mH.263 Format Attribute Module[0m)
+asterisk-1  | [1;30m [0mLoading codec_lpc10.so.
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mlpc10tolin[0m' from codec lpc10 to slin, table cost, 900000, computational cost 489
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mlintolpc10[0m' from codec slin to lpc10, table cost, 600000, computational cost 498
+asterisk-1  | [1;30m  == [0mcodec_lpc10.so => ([0;33mLPC10 2.4kbps Coder/Decoder[0m)
+asterisk-1  | [1;30m [0mLoading func_channel.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mCHANNEL[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mCHANNELS[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mCHANNEL_EXISTS[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mMASTER_CHANNEL[0m'
+asterisk-1  | [1;30m  == [0mfunc_channel.so => ([0;33mChannel information dialplan functions[0m)
+asterisk-1  | [1;30m [0mLoading bridge_simple.so.
+asterisk-1  | [1;30m  == [0mRegistered bridge technology simple_bridge
+asterisk-1  | [1;30m  == [0mbridge_simple.so => ([0;33mSimple two channel bridging module[0m)
+asterisk-1  | [1;30m [0mLoading app_alarmreceiver.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mAlarmReceiver[0m'
+asterisk-1  | [1;30m  == [0mapp_alarmreceiver.so => ([0;33mAlarm Receiver for Asterisk[0m)
+asterisk-1  | [1;30m [0mLoading func_rand.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mRAND[0m'
+asterisk-1  | [1;30m  == [0mfunc_rand.so => ([0;33mRandom number dialplan function[0m)
+asterisk-1  | [1;30m [0mLoading app_externalivr.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mExternalIVR[0m'
+asterisk-1  | [1;30m  == [0mapp_externalivr.so => ([0;33mExternal IVR Interface Application[0m)
+asterisk-1  | [1;30m [0mLoading app_dumpchan.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mDumpChan[0m'
+asterisk-1  | [1;30m  == [0mapp_dumpchan.so => ([0;33mDump Info About The Calling Channel[0m)
+asterisk-1  | [1;30m [0mLoading func_aes.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mAES_DECRYPT[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mAES_ENCRYPT[0m'
+asterisk-1  | [1;30m  == [0mfunc_aes.so => ([0;33mAES dialplan functions[0m)
+asterisk-1  | [1;30m [0mLoading app_reload.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mReload[0m'
+asterisk-1  | [1;30m  == [0mapp_reload.so => ([0;33mReload module(s)[0m)
+asterisk-1  | [1;30m [0mLoading app_exec.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mExec[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mTryExec[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mExecIf[0m'
+asterisk-1  | [1;30m  == [0mapp_exec.so => ([0;33mExecutes dialplan applications[0m)
+asterisk-1  | [1;30m [0mLoading func_math.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mMATH[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mINC[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mDEC[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mMIN[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mMAX[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mABS[0m'
+asterisk-1  | [1;30m  == [0mfunc_math.so => ([0;33mMathematical dialplan function[0m)
+asterisk-1  | [1;30m [0mLoading func_sha1.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mSHA1[0m'
+asterisk-1  | [1;30m  == [0mfunc_sha1.so => ([0;33mSHA-1 computation dialplan function[0m)
+asterisk-1  | [1;30m [0mLoading func_evalexten.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mEVAL_EXTEN[0m'
+asterisk-1  | [1;30m  == [0mfunc_evalexten.so => ([0;33mExtension evaluation function[0m)
+asterisk-1  | [1;30m [0mLoading app_stasis.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mStasis[0m'
+asterisk-1  | [1;30m  == [0mapp_stasis.so => ([0;33mStasis dialplan application[0m)
+asterisk-1  | [1;30m [0mLoading pbx_config.so.
+asterisk-1  | [1;30m    -- [0mIncluding switch 'Lua/' in context 'local'
+asterisk-1  | [1;30m    -- [0mIncluding switch 'Lua/' in context 'demo'
+asterisk-1  | [1;30m    -- [0mIncluding switch 'Lua/' in context 'public'
+asterisk-1  | [1;30m    -- [0mIncluding switch 'Lua/' in context 'default'
+asterisk-1  | [1;30m    -- [0mTime to scan old dialplan and merge leftovers back into the new: 0.000045 sec
+asterisk-1  | [1;30m    -- [0mTime to restore hints and swap in new dialplan: 0.000002 sec
+asterisk-1  | [1;30m    -- [0mTime to delete the old dialplan: 0.000016 sec
+asterisk-1  | [1;30m    -- [0mTotal time merge_contexts_delete: 0.000063 sec
+asterisk-1  | [1;30m    -- [0mpbx_config successfully loaded 6 contexts (enable debug for details).
+asterisk-1  | [1;30m  == [0mManager registered action DialplanExtensionAdd
+asterisk-1  | [1;30m  == [0mManager registered action DialplanExtensionRemove
+asterisk-1  | [1;30m  == [0mpbx_config.so => ([0;33mText Extension Configuration[0m)
+asterisk-1  | [1;30m [0mLoading func_json.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mJSON_DECODE[0m'
+asterisk-1  | [1;30m  == [0mfunc_json.so => ([0;33mJSON decoding function[0m)
+asterisk-1  | [1;30m [0mLoading app_readexten.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mReadExten[0m'
+asterisk-1  | [1;30m  == [0mapp_readexten.so => ([0;33mRead and evaluate extension validity[0m)
+asterisk-1  | [1;30m [0mLoading res_hep_rtcp.so.
+asterisk-1  | [Dec  4 10:27:22] [1;31mWARNING[0m[1]: [1;37mres_hep_rtcp.c[0m:[1;37m161[0m [1;37mload_module[0m: res_hep is disabled; declining module load
+asterisk-1  | [1;30m [0mLoading codec_ulaw.so.
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mulawtolin[0m' from codec ulaw to slin, table cost, 900000, computational cost 14
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mlintoulaw[0m' from codec slin to ulaw, table cost, 600000, computational cost 13
+asterisk-1  | [1;30m  == [0mcodec_ulaw.so => ([0;33mmu-Law Coder/Decoder[0m)
+asterisk-1  | [1;30m [0mLoading func_strings.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mFIELDQTY[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mFIELDNUM[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mFILTER[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mREPLACE[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mSTRREPLACE[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mSTRBETWEEN[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mLISTFILTER[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mREGEX[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mARRAY[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mQUOTE[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mCSV_QUOTE[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mLEN[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mSTRFTIME[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mSTRPTIME[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mEVAL[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mKEYPADHASH[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mHASHKEYS[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mHASH[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mClearHash[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mTOUPPER[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mTOLOWER[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mSHIFT[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mPOP[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mPUSH[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mUNSHIFT[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mPASSTHRU[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mTRIM[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mLTRIM[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mRTRIM[0m'
+asterisk-1  | [1;30m  == [0mfunc_strings.so => ([0;33mString handling dialplan functions[0m)
+asterisk-1  | [1;30m [0mLoading app_talkdetect.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mBackgroundDetect[0m'
+asterisk-1  | [1;30m  == [0mapp_talkdetect.so => ([0;33mPlayback with Talk Detection[0m)
+asterisk-1  | [1;30m [0mLoading pbx_realtime.so.
+asterisk-1  | [1;30m  == [0mpbx_realtime.so => ([0;33mRealtime Switch[0m)
+asterisk-1  | [1;30m [0mLoading app_read.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mRead[0m'
+asterisk-1  | [1;30m  == [0mapp_read.so => ([0;33mRead Variable Application[0m)
+asterisk-1  | [1;30m [0mLoading func_env.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mENV[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mSTAT[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mFILE[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mFILE_COUNT_LINE[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mFILE_FORMAT[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mDIRNAME[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mBASENAME[0m'
+asterisk-1  | [1;30m  == [0mfunc_env.so => ([0;33mEnvironment/filesystem dialplan functions[0m)
+asterisk-1  | [1;30m [0mLoading res_tonedetect.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mWaitForTone[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mToneScan[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mTONE_DETECT[0m'
+asterisk-1  | [1;30m  == [0mres_tonedetect.so => ([0;33mTone detection module[0m)
+asterisk-1  | [1;30m [0mLoading res_http_media_cache.so.
+asterisk-1  | [1;30m  == [0mRegistered bucket scheme 'http'
+asterisk-1  | [1;30m  == [0mRegistered bucket scheme 'https'
+asterisk-1  | [1;30m  == [0mres_http_media_cache.so => ([0;33mHTTP Media Cache Backend[0m)
+asterisk-1  | [1;30m [0mLoading app_record.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mRecord[0m'
+asterisk-1  | [1;30m  == [0mapp_record.so => ([0;33mTrivial Record Application[0m)
+asterisk-1  | [1;30m [0mLoading func_config.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mAST_CONFIG[0m'
+asterisk-1  | [1;30m  == [0mfunc_config.so => ([0;33mAsterisk configuration file variable access[0m)
+asterisk-1  | [1;30m [0mLoading res_stasis_snoop.so.
+asterisk-1  | [1;30m  == [0mres_stasis_snoop.so => ([0;33mStasis application snoop support[0m)
+asterisk-1  | [1;30m [0mLoading codec_gsm.so.
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mgsmtolin[0m' from codec gsm to slin, table cost, 900000, computational cost 256
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mlintogsm[0m' from codec slin to gsm, table cost, 600000, computational cost 688
+asterisk-1  | [1;30m  == [0mcodec_gsm.so => ([0;33mGSM Coder/Decoder[0m)
+asterisk-1  | [1;30m [0mLoading codec_amr.so.
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mamrtolin[0m' from codec amr to slin, table cost, 900000, computational cost 826
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mlintoamr[0m' from codec slin to amr, table cost, 600000, computational cost 3183
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mamrtolin16[0m' from codec amrwb to slin, table cost, 900000, computational cost 1881
+asterisk-1  | [1;30m  == [0mRegistered translator '[0;35mlin16toamr[0m' from codec slin to amrwb, table cost, 600000, computational cost 6333
+asterisk-1  | [1;30m  == [0mcodec_amr.so => ([0;33mAMR Coder/Decoder[0m)
+asterisk-1  | [1;30m [0mLoading res_ael_share.so.
+asterisk-1  | [1;30m  == [0mres_ael_share.so => ([0;33mshare-able code for AEL[0m)
+asterisk-1  | [1;30m [0mLoading app_disa.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mDISA[0m'
+asterisk-1  | [1;30m  == [0mapp_disa.so => ([0;33mDISA (Direct Inward System Access) Application[0m)
+asterisk-1  | [1;30m [0mLoading app_test.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mTestClient[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mTestServer[0m'
+asterisk-1  | [1;30m  == [0mapp_test.so => ([0;33mInterface Test Application[0m)
+asterisk-1  | [1;30m [0mLoading func_pjsip_endpoint.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mPJSIP_ENDPOINT[0m'
+asterisk-1  | [1;30m  == [0mfunc_pjsip_endpoint.so => ([0;33mGet information about a PJSIP endpoint[0m)
+asterisk-1  | [1;30m [0mLoading app_waituntil.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mWaitUntil[0m'
+asterisk-1  | [1;30m  == [0mapp_waituntil.so => ([0;33mWait until specified time[0m)
+asterisk-1  | [1;30m [0mLoading app_dial.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mDial[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mRetryDial[0m'
+asterisk-1  | [1;30m  == [0mapp_dial.so => ([0;33mDialing Application[0m)
+asterisk-1  | [1;30m [0mLoading res_stasis_device_state.so.
+asterisk-1  | [1;30m  == [0mres_stasis_device_state.so => ([0;33mStasis application device state support[0m)
+asterisk-1  | [1;30m [0mLoading app_bridgeaddchan.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mBridgeAdd[0m'
+asterisk-1  | [1;30m  == [0mapp_bridgeaddchan.so => ([0;33mBridge Add Channel Application[0m)
+asterisk-1  | [1;30m [0mLoading res_pjsip_stir_shaken.so.
+asterisk-1  | [1;30m  == [0mres_pjsip_stir_shaken.so => ([0;33mPJSIP STIR/SHAKEN Module for Asterisk[0m)
+asterisk-1  | [1;30m [0mLoading res_fax_spandsp.so.
+asterisk-1  | [1;30m    -- [0mRegistered handler for 'Spandsp' (Spandsp FAX Driver)
+asterisk-1  | [1;30m  == [0mres_fax_spandsp.so => ([0;33mSpandsp G.711 and T.38 FAX Technologies[0m)
+asterisk-1  | [1;30m [0mLoading res_prometheus.so.
+asterisk-1  | [1;30m  == [0mres_prometheus.so => ([0;33mAsterisk Prometheus Module[0m)
+asterisk-1  | [1;30m [0mLoading app_voicemail_odbc.so.
+asterisk-1  | [Dec  4 10:27:22] [1;31mWARNING[0m[1]: [1;37mapp_voicemail_odbc.c[0m:[1;37m5849[0m [1;37minboxcount2[0m: Failed to obtain database object for 'asterisk'!
+asterisk-1  | [Dec  4 10:27:22] [1;31mWARNING[0m[1]: [1;37mapp_voicemail_odbc.c[0m:[1;37m5849[0m [1;37minboxcount2[0m: Failed to obtain database object for 'asterisk'!
+asterisk-1  | [Dec  4 10:27:22] [1;31mWARNING[0m[1]: [1;37mapp_voicemail_odbc.c[0m:[1;37m5849[0m [1;37minboxcount2[0m: Failed to obtain database object for 'asterisk'!
+asterisk-1  | [Dec  4 10:27:22] [1;31mWARNING[0m[26]: [1;37mapp_voicemail_imap.c[0m:[1;37m2581[0m [1;37m__messagecount[0m: Couldn't find mailbox 1234 in context default
+asterisk-1  | [Dec  4 10:27:22] [1;31mWARNING[0m[26]: [1;37mapp_voicemail_imap.c[0m:[1;37m2581[0m [1;37m__messagecount[0m: Couldn't find mailbox 1234 in context devices@myaliases
+asterisk-1  | [Dec  4 10:27:22] [1;31mWARNING[0m[26]: [1;37mapp_voicemail_imap.c[0m:[1;37m2581[0m [1;37m__messagecount[0m: Couldn't find mailbox 1234 in context other
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mVoiceMail[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mVoiceMailMain[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mVMAuthenticate[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mVoiceMailPlayMsg[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mVMSayName[0m'
+asterisk-1  | [Dec  4 10:27:22] [1;31mERROR[0m[1]: [1;37mpbx_functions.c[0m:[1;37m394[0m [1;37m__ast_custom_function_register[0m: Function VM_INFO already registered.
+asterisk-1  | [1;30m  == [0mManager registered action VoicemailUsersList
+asterisk-1  | [1;30m  == [0mManager registered action VoicemailUserStatus
+asterisk-1  | [1;30m  == [0mManager registered action VoicemailRefresh
+asterisk-1  | [1;30m  == [0mManager registered action VoicemailBoxSummary
+asterisk-1  | [1;30m  == [0mManager registered action VoicemailMove
+asterisk-1  | [1;30m  == [0mManager registered action VoicemailRemove
+asterisk-1  | [1;30m  == [0mManager registered action VoicemailForward
+asterisk-1  | [Dec  4 10:27:22] [1;31mERROR[0m[1]: [1;37mapp_voicemail_odbc.c[0m:[1;37m15897[0m [1;37mload_module[0m: Failure registering applications, functions or tests
+asterisk-1  | [1;30m  == [0mUnregistered application 'VoiceMail'
+asterisk-1  | [1;30m  == [0mUnregistered application 'VoiceMailMain'
+asterisk-1  | [1;30m  == [0mUnregistered application 'VMAuthenticate'
+asterisk-1  | [1;30m  == [0mUnregistered application 'VoiceMailPlayMsg'
+asterisk-1  | [1;30m  == [0mUnregistered application 'VMSayName'
+asterisk-1  | [1;30m  == [0mManager unregistered action VoicemailUsersList
+asterisk-1  | [1;30m  == [0mManager unregistered action VoicemailUserStatus
+asterisk-1  | [1;30m  == [0mManager unregistered action VoicemailRefresh
+asterisk-1  | [1;30m  == [0mManager unregistered action VoicemailBoxSummary
+asterisk-1  | [1;30m  == [0mManager unregistered action VoicemailMove
+asterisk-1  | [1;30m  == [0mManager unregistered action VoicemailRemove
+asterisk-1  | [1;30m  == [0mManager unregistered action VoicemailForward
+asterisk-1  | [1;30m [0mLoading func_pjsip_aor.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mPJSIP_AOR[0m'
+asterisk-1  | [1;30m  == [0mfunc_pjsip_aor.so => ([0;33mGet information about a PJSIP AOR[0m)
+asterisk-1  | [1;30m [0mLoading res_pjsip_endpoint_identifier_anonymous.so.
+asterisk-1  | [1;30m  == [0mres_pjsip_endpoint_identifier_anonymous.so => ([0;33mPJSIP Anonymous endpoint identifier[0m)
+asterisk-1  | [1;30m [0mLoading pbx_ael.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mAELSub[0m'
+asterisk-1  | [1;30m  == [0mSetting global variable 'CONSOLE-AEL' to '"Console/dsp"'
+asterisk-1  | [1;30m  == [0mSetting global variable 'OUTBOUND-TRUNK' to '"Zap/g2"'
+asterisk-1  | [1;30m  == [0mSetting global variable 'OUTBOUND-TRUNKMSD' to '1'
+asterisk-1  | [1;30m    -- [0mIncluding switch 'DUNDi/e164' in context 'ael-dundi-e164-switch'
+asterisk-1  | [1;30m    -- [0mIncluding switch 'Lua/' in context 'default'
+asterisk-1  | [1;30m    -- [0mIncluding switch 'Lua/' in context 'public'
+asterisk-1  | [1;30m    -- [0mIncluding switch 'Lua/' in context 'demo'
+asterisk-1  | [1;30m    -- [0mIncluding switch 'Lua/' in context 'local'
+asterisk-1  | [1;30m    -- [0mTime to scan old dialplan and merge leftovers back into the new: 0.000045 sec
+asterisk-1  | [1;30m    -- [0mTime to restore hints and swap in new dialplan: 0.000003 sec
+asterisk-1  | [1;30m    -- [0mTime to delete the old dialplan: 0.000015 sec
+asterisk-1  | [1;30m    -- [0mTotal time merge_contexts_delete: 0.000063 sec
+asterisk-1  | [1;30m    -- [0mpbx_ael successfully loaded 7 contexts (enable debug for details).
+asterisk-1  | [1;30m  == [0mpbx_ael.so => ([0;33mAsterisk Extension Language Compiler[0m)
+asterisk-1  | [1;30m [0mLoading res_ari_asterisk.so.
+asterisk-1  | [1;30m  == [0mres_ari_asterisk.so => ([0;33mRESTful API module - Asterisk resources[0m)
+asterisk-1  | [1;30m [0mLoading res_stasis_answer.so.
+asterisk-1  | [1;30m  == [0mres_stasis_answer.so => ([0;33mStasis application answer support[0m)
+asterisk-1  | [1;30m [0mLoading res_ari_sounds.so.
+asterisk-1  | [1;30m  == [0mres_ari_sounds.so => ([0;33mRESTful API module - Sound resources[0m)
+asterisk-1  | [1;30m [0mLoading res_stasis_playback.so.
+asterisk-1  | [1;30m  == [0mres_stasis_playback.so => ([0;33mStasis application playback support[0m)
+asterisk-1  | [1;30m [0mLoading res_ari_recordings.so.
+asterisk-1  | [1;30m  == [0mres_ari_recordings.so => ([0;33mRESTful API module - Recording resources[0m)
+asterisk-1  | [1;30m [0mLoading res_ari_applications.so.
+asterisk-1  | [1;30m  == [0mres_ari_applications.so => ([0;33mRESTful API module - Stasis application resources[0m)
+asterisk-1  | [1;30m [0mLoading res_ari_endpoints.so.
+asterisk-1  | [1;30m  == [0mres_ari_endpoints.so => ([0;33mRESTful API module - Endpoint resources[0m)
+asterisk-1  | [1;30m [0mLoading res_ari_playbacks.so.
+asterisk-1  | [1;30m  == [0mres_ari_playbacks.so => ([0;33mRESTful API module - Playback control resources[0m)
+asterisk-1  | [1;30m [0mLoading func_pjsip_contact.so.
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mPJSIP_CONTACT[0m'
+asterisk-1  | [1;30m  == [0mfunc_pjsip_contact.so => ([0;33mGet information about a PJSIP contact[0m)
+asterisk-1  | [1;30m [0mLoading res_ari_events.so.
+asterisk-1  | [1;30m  == [0mWebSocket registered sub-protocol 'ari'
+asterisk-1  | [1;30m  == [0mres_ari_events.so => ([0;33mRESTful API module - WebSocket resource[0m)
+asterisk-1  | [1;30m [0mLoading res_hep_pjsip.so.
+asterisk-1  | [Dec  4 10:27:22] [1;31mWARNING[0m[1]: [1;37mres_hep_pjsip.c[0m:[1;37m236[0m [1;37mload_module[0m: res_hep is disabled; declining module load
+asterisk-1  | [1;30m [0mLoading res_ari_channels.so.
+asterisk-1  | [1;30m  == [0mres_ari_channels.so => ([0;33mRESTful API module - Channel resources[0m)
+asterisk-1  | [1;30m [0mLoading res_ari_device_states.so.
+asterisk-1  | [1;30m  == [0mres_ari_device_states.so => ([0;33mRESTful API module - Device state resources[0m)
+asterisk-1  | [1;30m [0mLoading res_ari_bridges.so.
+asterisk-1  | [1;30m  == [0mres_ari_bridges.so => ([0;33mRESTful API module - Bridge resources[0m)
+asterisk-1  | [1;30m [0mLoading res_manager_devicestate.so.
+asterisk-1  | [1;30m  == [0mManager registered action DeviceStateList
+asterisk-1  | [1;30m  == [0mres_manager_devicestate.so => ([0;33mManager Device State Topic Forwarder[0m)
+asterisk-1  | [1;30m [0mLoading app_queue.so.
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mQueue[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mAddQueueMember[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mRemoveQueueMember[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mPauseQueueMember[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mUnpauseQueueMember[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mQueueLog[0m'
+asterisk-1  | [1;30m  == [0mRegistered application '[1;36mQueueUpdate[0m'
+asterisk-1  | [1;30m  == [0mManager registered action QueueStatus
+asterisk-1  | [1;30m  == [0mManager registered action QueueSummary
+asterisk-1  | [1;30m  == [0mManager registered action QueueAdd
+asterisk-1  | [1;30m  == [0mManager registered action QueueRemove
+asterisk-1  | [1;30m  == [0mManager registered action QueuePause
+asterisk-1  | [1;30m  == [0mManager registered action QueueLog
+asterisk-1  | [1;30m  == [0mManager registered action QueuePenalty
+asterisk-1  | [1;30m  == [0mManager registered action QueueMemberRingInUse
+asterisk-1  | [1;30m  == [0mManager registered action QueueRule
+asterisk-1  | [1;30m  == [0mManager registered action QueueReload
+asterisk-1  | [1;30m  == [0mManager registered action QueueReset
+asterisk-1  | [1;30m  == [0mManager registered action QueueChangePriorityCaller
+asterisk-1  | [1;30m  == [0mManager registered action QueueWithdrawCaller
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mQUEUE_VARIABLES[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mQUEUE_EXISTS[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mQUEUE_MEMBER[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mQUEUE_MEMBER_COUNT[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mQUEUE_MEMBER_LIST[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mQUEUE_GET_CHANNEL[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mQUEUE_WAITING_COUNT[0m'
+asterisk-1  | [1;30m  == [0mRegistered custom function '[1;36mQUEUE_MEMBER_PENALTY[0m'
+asterisk-1  | [1;30m  == [0mapp_queue.so => ([0;33mTrue Call Queueing[0m)
+asterisk-1  | [1;30m [0mLoading res_manager_presencestate.so.
+asterisk-1  | [1;30m  == [0mManager registered action PresenceStateList
+asterisk-1  | [1;30m  == [0mres_manager_presencestate.so => ([0;33mManager Presence State Topic Forwarder[0m)
+asterisk-1  | [Dec  4 10:27:22] [1;31mWARNING[0m[1]: [1;37mloader.c[0m:[1;37m2409[0m [1;37mload_modules[0m: Some non-required modules failed to load.
+asterisk-1  | [Dec  4 10:27:22] [1;31mWARNING[0m[1]: [1;37mloader.c[0m:[1;37m2503[0m [1;37mload_modules[0m: Module 'res_adsi' has been loaded but may be removed in a future release.
+asterisk-1  | [Dec  4 10:27:22] [1;31mWARNING[0m[1]: [1;37mloader.c[0m:[1;37m2503[0m [1;37mload_modules[0m: Module 'app_adsiprog' has been loaded but may be removed in a future release.
+asterisk-1  | [Dec  4 10:27:22] [1;31mWARNING[0m[1]: [1;37mloader.c[0m:[1;37m2503[0m [1;37mload_modules[0m: Module 'app_getcpeid' has been loaded but may be removed in a future release.
+asterisk-1  | [Dec  4 10:27:22] [1;31mWARNING[0m[1]: [1;37mloader.c[0m:[1;37m2503[0m [1;37mload_modules[0m: Module 'app_macro' has been loaded but was deprecated in Asterisk version 16 and will be removed in Asterisk version 21. Its replacement is 'app_stack (GoSub)'.
+asterisk-1  | [Dec  4 10:27:22] [1;31mERROR[0m[1]: [1;37mloader.c[0m:[1;37m2524[0m [1;37mload_modules[0m: cdr_radius declined to load.
+asterisk-1  | [Dec  4 10:27:22] [1;31mERROR[0m[1]: [1;37mloader.c[0m:[1;37m2524[0m [1;37mload_modules[0m: cdr_sqlite3_custom declined to load.
+asterisk-1  | [Dec  4 10:27:22] [1;31mERROR[0m[1]: [1;37mloader.c[0m:[1;37m2524[0m [1;37mload_modules[0m: cel_sqlite3_custom declined to load.
+asterisk-1  | [Dec  4 10:27:22] [1;31mERROR[0m[1]: [1;37mloader.c[0m:[1;37m2524[0m [1;37mload_modules[0m: cdr_pgsql declined to load.
+asterisk-1  | [Dec  4 10:27:22] [1;31mERROR[0m[1]: [1;37mloader.c[0m:[1;37m2524[0m [1;37mload_modules[0m: cdr_tds declined to load.
+asterisk-1  | [Dec  4 10:27:22] [1;31mERROR[0m[1]: [1;37mloader.c[0m:[1;37m2524[0m [1;37mload_modules[0m: cel_radius declined to load.
+asterisk-1  | [Dec  4 10:27:22] [1;31mERROR[0m[1]: [1;37mloader.c[0m:[1;37m2524[0m [1;37mload_modules[0m: cel_tds declined to load.
+asterisk-1  | [Dec  4 10:27:22] [1;31mERROR[0m[1]: [1;37mloader.c[0m:[1;37m2524[0m [1;37mload_modules[0m: app_voicemail declined to load.
+asterisk-1  | [Dec  4 10:27:22] [1;31mERROR[0m[1]: [1;37mloader.c[0m:[1;37m2524[0m [1;37mload_modules[0m: chan_unistim declined to load.
+asterisk-1  | [Dec  4 10:27:22] [1;31mERROR[0m[1]: [1;37mloader.c[0m:[1;37m2524[0m [1;37mload_modules[0m: pbx_dundi declined to load.
+asterisk-1  | [Dec  4 10:27:22] [1;31mERROR[0m[1]: [1;37mloader.c[0m:[1;37m2524[0m [1;37mload_modules[0m: res_hep_rtcp declined to load.
+asterisk-1  | [Dec  4 10:27:22] [1;31mERROR[0m[1]: [1;37mloader.c[0m:[1;37m2524[0m [1;37mload_modules[0m: app_voicemail_odbc declined to load.
+asterisk-1  | [Dec  4 10:27:22] [1;31mERROR[0m[1]: [1;37mloader.c[0m:[1;37m2524[0m [1;37mload_modules[0m: res_hep_pjsip declined to load.
+asterisk-1  | [1;32mAsterisk Ready.[0m
+asterisk-1  | [Dec  4 10:27:27] [1;31mWARNING[0m[35]: [1;37mpjproject[0m:[1;37m[0m [1;37m<?>[0m: 	                   SSL SSL_ERROR_SSL (Handshake): Level: 0 err: <167772427> <error:0A00010B:SSL routines::wrong version number> len: 0 peer: 172.20.0.10:40545
