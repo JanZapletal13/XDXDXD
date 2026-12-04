@@ -3,6 +3,7 @@
 debug=2
 log_stderror=yes
 children=4
+enable_tls=yes
 
 listen=udp:0.0.0.0:5060
 listen=tcp:0.0.0.0:5060
