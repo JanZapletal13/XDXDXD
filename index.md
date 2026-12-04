@@ -95,7 +95,7 @@ Všechny jsou v adresáři `captures/`: `trunk-udp.pcap`, `trunk-tcp.pcap`, `cli
 
 Trunk přes TLS se nepodařilo zprovoznit. V zachyceném handshaku Kamailio nabídl TLS 1.2, Asterisk odpověděl **TLS 1.0** se šifrou `TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA` a Kamailio (klient nastavený přesně na TLS 1.2) spojení ukončil alertem `protocol_version` (70). Při jiných nastaveních jsme viděli i alert `illegal_parameter` (47) a při vynucené RSA výměně klíčů alert `handshake_failure` (40). Důvod, proč Asterisk volí TLS 1.0, jsme nezjistili. Vyzkoušená nastavení jsou ve skriptu `tls-matrix.sh`.
 
-{% include_relative mereni.md %}
+{% include_relative measure.sh %}
 
 ## 5. Vlastní názor a přínos
 
